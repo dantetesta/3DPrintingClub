@@ -1,0 +1,36 @@
+{
+  "numero": 2,
+  "tipo": "dica",
+  "slug": "primeira-camada-perfeita",
+  "titulo": "Primeira camada perfeita Nivelamento, bico e aderência",
+  "tema": "Processo",
+  "resumo": "Quase toda impressão que falha, falha na primeira camada. Dominar esse começo elimina a maior parte dos problemas de iniciante.",
+  "palavras_chave": [
+    "primeira camada",
+    "nivelamento",
+    "aderência",
+    "mesa",
+    "z offset",
+    "descolando"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/002-primeira-camada-perfeita/arte.svg",
+  "pagina": "dicas/002-primeira-camada-perfeita/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/002-primeira-camada-perfeita/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-002-primeira-camada-perfeita.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/002-primeira-camada-perfeita/arte.svg",
+    "dicas/002-primeira-camada-perfeita/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+      "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+    },
+    {
+      "titulo": "Camadas e perímetros, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"
+    }
+  ]
+}
