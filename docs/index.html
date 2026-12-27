@@ -1,13 +1,37 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>3D Printing Club · Dicas de impressão 3D</title>
-<meta name="description" content="Dicas diárias de impressão 3D em filamento, do primeiro filamento ao primeiro faturamento.">
+<meta name="description" content="Dicas de impressão 3D em filamento e artigos do universo 3D, do primeiro filamento ao primeiro faturamento.">
+<meta property="og:title" content="3D Printing Club">
+<meta property="og:description" content="Do primeiro filamento ao primeiro faturamento. Dicas, artigos e catálogo completo.">
+<meta property="og:image" content="assets/banner.svg">
 <link rel="stylesheet" href="assets/css/style.css"><link rel="icon" href="assets/favicon.svg"></head><body>
-<header class="hero"><h1>3D PRINTING <span>CLUB</span></h1>
-<p>Do primeiro filamento ao primeiro faturamento. Dicas diárias, artigos do universo 3D e a trilha completa do iniciante ao profissional, tudo consultável aqui.</p></header>
-<div class="wrap"><div class="toolbar">
-<input type="search" id="busca" placeholder="Buscar dica, por exemplo: umidade, suporte, preço">
+<nav class="topo"><a class="marca" href="./">🧡 3D PRINTING <span>CLUB</span></a>
+<div class="menu"><a href="#dicas">Dicas</a><a href="#artigos">Artigos</a><a href="#catalogo">Catálogo</a><a href="https://github.com/dantetesta/3DPrintingClub">GitHub</a></div></nav>
+<header class="hero">
+<img class="banner" src="assets/banner.svg" alt="3D Printing Club, do primeiro filamento ao primeiro faturamento">
+<p class="slogan">Dicas, artigos do universo 3D e a trilha completa do iniciante ao profissional, tudo consultável aqui.</p>
+<div class="acoes"><a class="cta" href="#dicas">Começar pelas 10 dicas</a><a class="cta ghost" href="#artigos">Ler os artigos</a></div>
+<div class="stats"><div><strong>10</strong><span>dicas principais</span></div><div><strong>1</strong><span>artigo publicado</span></div><div><strong>100%</strong><span>consultável quando quiser</span></div></div>
+</header>
+<main class="wrap">
+<section id="dicas" class="secao"><h2>🖨️ Comece por aqui</h2><p class="sub">As primeiras dicas da trilha, em ordem. Clique e leia a página completa, com arte, diagrama e checklist.</p>
+<div class="quicks"><a class="quick" href="dicas/001-pla-petg-ou-abs/"><span>01</span>PLA, PETG ou ABS? Qual filamento escolher para começar</a>
+<a class="quick" href="dicas/002-primeira-camada-perfeita/"><span>02</span>Primeira camada perfeita Nivelamento, bico e aderência</a>
+<a class="quick" href="dicas/003-filamento-umido/"><span>03</span>Filamento úmido? Sinais, secagem e armazenamento</a>
+<a class="quick" href="dicas/004-temperatura-certa/"><span>04</span>Temperatura certa Torre de temperatura sem chute</a>
+<a class="quick" href="dicas/005-retracao-e-stringing/"><span>05</span>Retração e stringing Acabe com os fios na peça</a></div></section>
+<section id="artigos" class="secao"><h2>📰 Artigos do universo 3D</h2><p class="sub">Tecnologia, mercado, materiais, modelagem e negócios.</p>
+<div class="quicks"><a class="quick artigo" href="artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/"><span>📰</span>Impressão 3D: do hobby à pequena fábrica<small>Como a impressão 3D saiu do hobby e virou ferramenta de produção para quem domina processo, material e precificação.</small></a></div></section>
+<section id="catalogo" class="secao"><h2>🔎 Catálogo completo</h2><p class="sub">Busque por palavra ou filtre por tema e tipo. Tudo que já saiu no grupo fica guardado aqui.</p>
+<div class="toolbar">
+<input type="search" id="busca" placeholder="Buscar, por exemplo: umidade, suporte, preço">
+<select id="tipo"><option value="">Dicas e artigos</option><option value="dica">Só dicas</option><option value="artigo">Só artigos</option></select>
 <select id="tema"><option value="">Todos os temas</option></select></div>
-<div class="grid" id="grid"></div></div>
+<div class="grid" id="grid"><p>Carregando o catálogo...</p></div></section>
+<section class="secao admins"><h2>👥 Administradores do grupo</h2>
+<p><strong>Dante Testa</strong>, fundador · <strong>Eric Bomfim</strong> · <strong>Fernando Lisboa</strong></p>
+<p class="sub">Bora imprimir, camada por camada. 🖨️🧡</p></section>
+</main>
 <footer>3D Printing Club · Comunidade de impressão 3D do Dante Testa · <a href="https://github.com/dantetesta/3DPrintingClub">Repositório no GitHub</a></footer>
 <script src="assets/js/app.js"></script></body></html>

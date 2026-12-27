@@ -15,3 +15,20 @@ article h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.2;margin:18px 0 6px}
 footer{text-align:center;color:#8fb0e8;padding:28px 16px;border-top:1px solid #213f7d}.voltar{display:inline-block;margin-bottom:16px}
 .kw{color:#8fb0e8;font-size:.9rem}.nav-dicas{display:flex;justify-content:space-between;gap:16px;margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15)}
 .nav-dicas a{color:#f97316;font-weight:700;text-decoration:none}
+
+.topo{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 22px;background:rgba(8,18,48,.94);border-bottom:1px solid #213f7d;backdrop-filter:blur(8px)}
+.marca{color:#fff;font-weight:800;text-decoration:none;letter-spacing:.4px}.marca span{color:#ff7a1a}
+.menu{display:flex;gap:18px;flex-wrap:wrap}.menu a{color:#bcd8ff;text-decoration:none;font-weight:600}.menu a:hover{color:#ffb066}
+.hero{padding:34px 20px 42px}.banner{width:min(1080px,100%);border-radius:22px;border:1px solid #2a4a8a;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.slogan{font-size:1.12rem}.acoes{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.cta{background:#ff7a1a;color:#141414;font-weight:800;text-decoration:none;padding:14px 24px;border-radius:14px}
+.cta.ghost{background:transparent;color:#ffb066;border:2px solid #ff7a1a}
+.stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.stats div{background:#0b1c44;border:1px solid #213f7d;border-radius:16px;padding:16px 24px;min-width:160px}
+.stats strong{display:block;font-size:1.9rem;color:#ff7a1a}.stats span{color:#bcd8ff}
+.secao{margin:44px 0}.secao h2{font-size:clamp(1.5rem,4vw,2.1rem);margin:0 0 6px}.sub{color:#bcd8ff;margin:0 0 18px}
+.quicks{display:grid;gap:12px}.quick{display:flex;gap:14px;align-items:center;background:#0b1c44;border:1px solid #213f7d;border-radius:16px;padding:16px 18px;color:#eef4ff;text-decoration:none;font-weight:700}
+.quick:hover{border-color:#ff7a1a}.quick span{background:#ff7a1a;color:#141414;border-radius:10px;padding:6px 10px;font-weight:800}
+.quick small{display:block;color:#bcd8ff;font-weight:400;margin-top:4px}.quick.artigo{align-items:flex-start}
+.admins{background:#0b1c44;border:1px solid #213f7d;border-radius:20px;padding:26px}
+.card{transition:transform .15s ease,border-color .15s ease}.card:hover{transform:translateY(-3px);border-color:#ff7a1a}
