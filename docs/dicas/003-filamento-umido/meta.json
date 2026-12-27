@@ -1,0 +1,37 @@
+{
+  "numero": 3,
+  "tipo": "dica",
+  "slug": "filamento-umido",
+  "titulo": "Filamento úmido? Sinais, secagem e armazenamento",
+  "tema": "Filamentos",
+  "resumo": "Filamento absorve umidade do ar. Quando ele está úmido, a qualidade cai mesmo com a impressora perfeitamente ajustada.",
+  "palavras_chave": [
+    "filamento úmido",
+    "secagem",
+    "armazenamento",
+    "bolhas",
+    "estalos",
+    "sílica",
+    "stringing"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/003-filamento-umido/arte.svg",
+  "pagina": "dicas/003-filamento-umido/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/003-filamento-umido/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-003-filamento-umido.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/003-filamento-umido/arte.svg",
+    "dicas/003-filamento-umido/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Secagem de filamento, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/drying-filament_332086"
+    },
+    {
+      "titulo": "Guia de filamentos da Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/filament/beginner"
+    }
+  ]
+}

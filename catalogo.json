@@ -1,0 +1,387 @@
+{
+  "projeto": "3D Printing Club",
+  "site": "https://dantetesta.github.io/3DPrintingClub",
+  "repositorio": "https://github.com/dantetesta/3DPrintingClub",
+  "atualizado_em": "2026-12-27",
+  "itens": [
+    {
+      "numero": 1,
+      "tipo": "dica",
+      "slug": "pla-petg-ou-abs",
+      "titulo": "PLA, PETG ou ABS? Qual filamento escolher para começar",
+      "tema": "Filamentos",
+      "resumo": "A escolha do primeiro filamento decide se suas primeiras semanas serão de aprendizado ou de frustração. Comece pelo material certo para o seu momento.",
+      "palavras_chave": [
+        "pla",
+        "petg",
+        "abs",
+        "filamento",
+        "iniciante",
+        "qual comprar"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/001-pla-petg-ou-abs/arte.svg",
+      "pagina": "dicas/001-pla-petg-ou-abs/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/001-pla-petg-ou-abs/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-001-pla-petg-ou-abs.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/001-pla-petg-ou-abs/arte.svg",
+        "dicas/001-pla-petg-ou-abs/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Guia de materiais da Prusa (oficial)",
+          "url": "https://help.prusa3d.com/category/material-guide_220"
+        },
+        {
+          "titulo": "Guia de filamentos para iniciantes da Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/filament/beginner"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tipo": "dica",
+      "slug": "primeira-camada-perfeita",
+      "titulo": "Primeira camada perfeita Nivelamento, bico e aderência",
+      "tema": "Processo",
+      "resumo": "Quase toda impressão que falha, falha na primeira camada. Dominar esse começo elimina a maior parte dos problemas de iniciante.",
+      "palavras_chave": [
+        "primeira camada",
+        "nivelamento",
+        "aderência",
+        "mesa",
+        "z offset",
+        "descolando"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/002-primeira-camada-perfeita/arte.svg",
+      "pagina": "dicas/002-primeira-camada-perfeita/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/002-primeira-camada-perfeita/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-002-primeira-camada-perfeita.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/002-primeira-camada-perfeita/arte.svg",
+        "dicas/002-primeira-camada-perfeita/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+          "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+        },
+        {
+          "titulo": "Camadas e perímetros, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tipo": "dica",
+      "slug": "filamento-umido",
+      "titulo": "Filamento úmido? Sinais, secagem e armazenamento",
+      "tema": "Filamentos",
+      "resumo": "Filamento absorve umidade do ar. Quando ele está úmido, a qualidade cai mesmo com a impressora perfeitamente ajustada.",
+      "palavras_chave": [
+        "filamento úmido",
+        "secagem",
+        "armazenamento",
+        "bolhas",
+        "estalos",
+        "sílica",
+        "stringing"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/003-filamento-umido/arte.svg",
+      "pagina": "dicas/003-filamento-umido/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/003-filamento-umido/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-003-filamento-umido.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/003-filamento-umido/arte.svg",
+        "dicas/003-filamento-umido/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Secagem de filamento, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/drying-filament_332086"
+        },
+        {
+          "titulo": "Guia de filamentos da Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/filament/beginner"
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tipo": "dica",
+      "slug": "temperatura-certa",
+      "titulo": "Temperatura certa Torre de temperatura sem chute",
+      "tema": "Processo",
+      "resumo": "Temperatura errada gera fio, peça fraca ou acabamento feio. A torre de temperatura transforma chute em decisão com prova visual.",
+      "palavras_chave": [
+        "temperatura",
+        "torre de temperatura",
+        "bico",
+        "mesa",
+        "ajuste",
+        "calibração"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/004-temperatura-certa/arte.svg",
+      "pagina": "dicas/004-temperatura-certa/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/004-temperatura-certa/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-004-temperatura-certa.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/004-temperatura-certa/arte.svg",
+        "dicas/004-temperatura-certa/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Modelos de torre de temperatura no Printables",
+          "url": "https://www.printables.com/tag/temptower"
+        },
+        {
+          "titulo": "Guia de materiais da Prusa (oficial)",
+          "url": "https://help.prusa3d.com/category/material-guide_220"
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tipo": "dica",
+      "slug": "retracao-e-stringing",
+      "titulo": "Retração e stringing Acabe com os fios na peça",
+      "tema": "Processo",
+      "resumo": "Aquela teia de fios entre as partes da peça tem nome, stringing, e tem solução: retração bem ajustada, temperatura sob controle e filamento seco.",
+      "palavras_chave": [
+        "retração",
+        "stringing",
+        "fios",
+        "teia",
+        "cabelo",
+        "ajuste"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/005-retracao-e-stringing/arte.svg",
+      "pagina": "dicas/005-retracao-e-stringing/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/005-retracao-e-stringing/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-005-retracao-e-stringing.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/005-retracao-e-stringing/arte.svg",
+        "dicas/005-retracao-e-stringing/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Teste de retração no Printables",
+          "url": "https://www.printables.com/model/8283-retraction-dual-tower-test/files"
+        },
+        {
+          "titulo": "Secagem de filamento, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/drying-filament_332086"
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tipo": "dica",
+      "slug": "suportes-sem-sofrimento",
+      "titulo": "Suportes sem sofrimento Orientação, tipo e remoção limpa",
+      "tema": "Processo",
+      "resumo": "Suporte bem pensado some da peça sem deixar cicatriz. Suporte mal pensado vira a parte mais demorada do trabalho.",
+      "palavras_chave": [
+        "suporte",
+        "suporte em árvore",
+        "overhang",
+        "remoção",
+        "orientação da peça"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/006-suportes-sem-sofrimento/arte.svg",
+      "pagina": "dicas/006-suportes-sem-sofrimento/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/006-suportes-sem-sofrimento/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-006-suportes-sem-sofrimento.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/006-suportes-sem-sofrimento/arte.svg",
+        "dicas/006-suportes-sem-sofrimento/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Material de suporte, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/support-material_1698"
+        },
+        {
+          "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+          "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tipo": "dica",
+      "slug": "velocidade-e-camada",
+      "titulo": "Velocidade e camada Qualidade sem perder o dia inteiro",
+      "tema": "Qualidade",
+      "resumo": "Altura de camada e velocidade decidem o equilíbrio entre beleza, força e tempo. Profissional é quem escolhe esse equilíbrio de propósito.",
+      "palavras_chave": [
+        "velocidade",
+        "altura de camada",
+        "qualidade",
+        "tempo de impressão",
+        "resolução"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/007-velocidade-e-camada/arte.svg",
+      "pagina": "dicas/007-velocidade-e-camada/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/007-velocidade-e-camada/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-007-velocidade-e-camada.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/007-velocidade-e-camada/arte.svg",
+        "dicas/007-velocidade-e-camada/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Camadas e perímetros, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"
+        },
+        {
+          "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+          "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tipo": "dica",
+      "slug": "preenchimento-e-paredes",
+      "titulo": "Preenchimento e paredes Resistência sem desperdício",
+      "tema": "Qualidade",
+      "resumo": "Peça forte não é peça maciça. Paredes bem dimensionadas e preenchimento inteligente entregam resistência gastando muito menos material e tempo.",
+      "palavras_chave": [
+        "preenchimento",
+        "infill",
+        "paredes",
+        "perímetros",
+        "resistência",
+        "economia"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/008-preenchimento-e-paredes/arte.svg",
+      "pagina": "dicas/008-preenchimento-e-paredes/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/008-preenchimento-e-paredes/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-008-preenchimento-e-paredes.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/008-preenchimento-e-paredes/arte.svg",
+        "dicas/008-preenchimento-e-paredes/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Camadas e perímetros, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"
+        },
+        {
+          "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+          "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tipo": "dica",
+      "slug": "manutencao-preventiva",
+      "titulo": "Manutenção preventiva Impressora confiável todo dia",
+      "tema": "Manutenção",
+      "resumo": "Impressora que trabalha todo dia precisa de rotina de cuidado. Poucos minutos por semana evitam a falha bem no meio da encomenda.",
+      "palavras_chave": [
+        "manutenção",
+        "limpeza",
+        "bico",
+        "correia",
+        "entupimento",
+        "preventiva"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/009-manutencao-preventiva/arte.svg",
+      "pagina": "dicas/009-manutencao-preventiva/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/009-manutencao-preventiva/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-009-manutencao-preventiva.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/009-manutencao-preventiva/arte.svg",
+        "dicas/009-manutencao-preventiva/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Base de conhecimento Prusa (oficial)",
+          "url": "https://help.prusa3d.com/category/using-the-printer_202"
+        },
+        {
+          "titulo": "Guia de filamentos da Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/filament/beginner"
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tipo": "dica",
+      "slug": "precificacao-e-venda",
+      "titulo": "Precificação e venda Do hobby ao faturamento",
+      "tema": "Negócios",
+      "resumo": "Vender peça impressa sem calcular custo é trabalhar de graça com a impressora ligada. Preço profissional nasce de conta simples e completa.",
+      "palavras_chave": [
+        "precificação",
+        "venda",
+        "custo",
+        "lucro",
+        "negócio",
+        "encomenda"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/010-precificacao-e-venda/arte.svg",
+      "pagina": "dicas/010-precificacao-e-venda/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-010-precificacao-e-venda.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/010-precificacao-e-venda/arte.svg",
+        "dicas/010-precificacao-e-venda/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Calculadora de custo de impressão 3D",
+          "url": "https://wpcalc.com/pt/financas/calculadora-custo-impressao-3d/"
+        },
+        {
+          "titulo": "Guia de precificação de impressão 3D",
+          "url": "https://custo3d.com/blog/precificacao-de-impressao-3d-o-guia-definitivo-para-cobrar-certo"
+        }
+      ]
+    },
+    {
+      "numero": null,
+      "tipo": "artigo",
+      "slug": "2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica",
+      "titulo": "Impressão 3D: do hobby à pequena fábrica",
+      "tema": "Universo 3D",
+      "resumo": "Como a impressão 3D saiu do hobby e virou ferramenta de produção para quem domina processo, material e precificação.",
+      "palavras_chave": [
+        "universo 3d",
+        "mercado",
+        "negócios",
+        "produção",
+        "empreendedorismo"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/capa.svg",
+      "pagina": "artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/",
+      "repostagens": []
+    }
+  ]
+}
