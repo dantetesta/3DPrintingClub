@@ -1,0 +1,36 @@
+{
+  "numero": 5,
+  "tipo": "dica",
+  "slug": "retracao-e-stringing",
+  "titulo": "Retração e stringing Acabe com os fios na peça",
+  "tema": "Processo",
+  "resumo": "Aquela teia de fios entre as partes da peça tem nome, stringing, e tem solução: retração bem ajustada, temperatura sob controle e filamento seco.",
+  "palavras_chave": [
+    "retração",
+    "stringing",
+    "fios",
+    "teia",
+    "cabelo",
+    "ajuste"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/005-retracao-e-stringing/arte.svg",
+  "pagina": "dicas/005-retracao-e-stringing/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/005-retracao-e-stringing/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-005-retracao-e-stringing.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/005-retracao-e-stringing/arte.svg",
+    "dicas/005-retracao-e-stringing/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Teste de retração no Printables",
+      "url": "https://www.printables.com/model/8283-retraction-dual-tower-test/files"
+    },
+    {
+      "titulo": "Secagem de filamento, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/drying-filament_332086"
+    }
+  ]
+}
