@@ -1,0 +1,35 @@
+{
+  "numero": 6,
+  "tipo": "dica",
+  "slug": "suportes-sem-sofrimento",
+  "titulo": "Suportes sem sofrimento Orientação, tipo e remoção limpa",
+  "tema": "Processo",
+  "resumo": "Suporte bem pensado some da peça sem deixar cicatriz. Suporte mal pensado vira a parte mais demorada do trabalho.",
+  "palavras_chave": [
+    "suporte",
+    "suporte em árvore",
+    "overhang",
+    "remoção",
+    "orientação da peça"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/006-suportes-sem-sofrimento/arte.svg",
+  "pagina": "dicas/006-suportes-sem-sofrimento/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/006-suportes-sem-sofrimento/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-006-suportes-sem-sofrimento.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/006-suportes-sem-sofrimento/arte.svg",
+    "dicas/006-suportes-sem-sofrimento/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Material de suporte, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/support-material_1698"
+    },
+    {
+      "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+      "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+    }
+  ]
+}
