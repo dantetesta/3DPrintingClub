@@ -1,0 +1,36 @@
+{
+  "numero": 1,
+  "tipo": "dica",
+  "slug": "pla-petg-ou-abs",
+  "titulo": "PLA, PETG ou ABS? Qual filamento escolher para começar",
+  "tema": "Filamentos",
+  "resumo": "A escolha do primeiro filamento decide se suas primeiras semanas serão de aprendizado ou de frustração. Comece pelo material certo para o seu momento.",
+  "palavras_chave": [
+    "pla",
+    "petg",
+    "abs",
+    "filamento",
+    "iniciante",
+    "qual comprar"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/001-pla-petg-ou-abs/arte.svg",
+  "pagina": "dicas/001-pla-petg-ou-abs/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/001-pla-petg-ou-abs/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-001-pla-petg-ou-abs.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/001-pla-petg-ou-abs/arte.svg",
+    "dicas/001-pla-petg-ou-abs/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Guia de materiais da Prusa (oficial)",
+      "url": "https://help.prusa3d.com/category/material-guide_220"
+    },
+    {
+      "titulo": "Guia de filamentos para iniciantes da Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/filament/beginner"
+    }
+  ]
+}
