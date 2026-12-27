@@ -1,0 +1,36 @@
+{
+  "numero": 9,
+  "tipo": "dica",
+  "slug": "manutencao-preventiva",
+  "titulo": "Manutenção preventiva Impressora confiável todo dia",
+  "tema": "Manutenção",
+  "resumo": "Impressora que trabalha todo dia precisa de rotina de cuidado. Poucos minutos por semana evitam a falha bem no meio da encomenda.",
+  "palavras_chave": [
+    "manutenção",
+    "limpeza",
+    "bico",
+    "correia",
+    "entupimento",
+    "preventiva"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/009-manutencao-preventiva/arte.svg",
+  "pagina": "dicas/009-manutencao-preventiva/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/009-manutencao-preventiva/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-009-manutencao-preventiva.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/009-manutencao-preventiva/arte.svg",
+    "dicas/009-manutencao-preventiva/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Base de conhecimento Prusa (oficial)",
+      "url": "https://help.prusa3d.com/category/using-the-printer_202"
+    },
+    {
+      "titulo": "Guia de filamentos da Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/filament/beginner"
+    }
+  ]
+}
