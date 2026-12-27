@@ -13,4 +13,5 @@ article{max-width:820px;margin:0 auto}article img.arte{width:100%;border-radius:
 article h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.2;margin:18px 0 6px}article h2{color:#ffb066;margin-top:34px}
 .lead{color:#bcd8ff;font-size:1.12rem}.check{background:#0b1c44;border:1px solid #213f7d;border-left:5px solid #ff7a1a;border-radius:14px;padding:16px 22px;margin:28px 0}
 footer{text-align:center;color:#8fb0e8;padding:28px 16px;border-top:1px solid #213f7d}.voltar{display:inline-block;margin-bottom:16px}
-.kw{color:#8fb0e8;font-size:.9rem}
+.kw{color:#8fb0e8;font-size:.9rem}.nav-dicas{display:flex;justify-content:space-between;gap:16px;margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15)}
+.nav-dicas a{color:#f97316;font-weight:700;text-decoration:none}

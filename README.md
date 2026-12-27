@@ -22,6 +22,10 @@ Arquivo vivo do grupo 3D Printing Club no WhatsApp. Toda dica e todo artigo post
 - `catalogo.json` e `catalogo.md` índice consultável de tudo que já foi postado.
 - `docs/catalogo.json` cópia do catálogo servida ao site para busca e filtros.
 
+## Regra de links no grupo
+
+No grupo do WhatsApp, postar somente links das páginas HTML publicadas do site, conferidas respondendo 200 antes da postagem. Nunca postar link de arquivo do repositório, blob do GitHub, catálogo ou caminho interno como link de leitura para os membros. Se a página ainda não responder 200, segurar o link e postar sem link quebrado ou aguardar a publicação.
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte o catálogo pelas palavras-chave e reposte a arte correspondente, em vez de gerar uma nova sobre o mesmo tema. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Cada repostagem é registrada no campo `repostagens` do `meta.json` da dica.
