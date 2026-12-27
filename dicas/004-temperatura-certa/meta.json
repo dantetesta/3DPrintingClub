@@ -1,0 +1,36 @@
+{
+  "numero": 4,
+  "tipo": "dica",
+  "slug": "temperatura-certa",
+  "titulo": "Temperatura certa Torre de temperatura sem chute",
+  "tema": "Processo",
+  "resumo": "Temperatura errada gera fio, peça fraca ou acabamento feio. A torre de temperatura transforma chute em decisão com prova visual.",
+  "palavras_chave": [
+    "temperatura",
+    "torre de temperatura",
+    "bico",
+    "mesa",
+    "ajuste",
+    "calibração"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/004-temperatura-certa/arte.svg",
+  "pagina": "dicas/004-temperatura-certa/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/004-temperatura-certa/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-004-temperatura-certa.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/004-temperatura-certa/arte.svg",
+    "dicas/004-temperatura-certa/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Modelos de torre de temperatura no Printables",
+      "url": "https://www.printables.com/tag/temptower"
+    },
+    {
+      "titulo": "Guia de materiais da Prusa (oficial)",
+      "url": "https://help.prusa3d.com/category/material-guide_220"
+    }
+  ]
+}
