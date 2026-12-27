@@ -1,0 +1,36 @@
+{
+  "numero": 8,
+  "tipo": "dica",
+  "slug": "preenchimento-e-paredes",
+  "titulo": "Preenchimento e paredes Resistência sem desperdício",
+  "tema": "Qualidade",
+  "resumo": "Peça forte não é peça maciça. Paredes bem dimensionadas e preenchimento inteligente entregam resistência gastando muito menos material e tempo.",
+  "palavras_chave": [
+    "preenchimento",
+    "infill",
+    "paredes",
+    "perímetros",
+    "resistência",
+    "economia"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/008-preenchimento-e-paredes/arte.svg",
+  "pagina": "dicas/008-preenchimento-e-paredes/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/008-preenchimento-e-paredes/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-008-preenchimento-e-paredes.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/008-preenchimento-e-paredes/arte.svg",
+    "dicas/008-preenchimento-e-paredes/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Camadas e perímetros, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/layers-and-perimeters_1748"
+    },
+    {
+      "titulo": "Primeira impressão no PrusaSlicer (oficial)",
+      "url": "https://help.prusa3d.com/article/first-print-with-prusaslicer-2-9_1753?product=prusaslicer"
+    }
+  ]
+}
