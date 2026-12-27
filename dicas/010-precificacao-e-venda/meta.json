@@ -1,0 +1,36 @@
+{
+  "numero": 10,
+  "tipo": "dica",
+  "slug": "precificacao-e-venda",
+  "titulo": "Precificação e venda Do hobby ao faturamento",
+  "tema": "Negócios",
+  "resumo": "Vender peça impressa sem calcular custo é trabalhar de graça com a impressora ligada. Preço profissional nasce de conta simples e completa.",
+  "palavras_chave": [
+    "precificação",
+    "venda",
+    "custo",
+    "lucro",
+    "negócio",
+    "encomenda"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "dicas/010-precificacao-e-venda/arte.svg",
+  "pagina": "dicas/010-precificacao-e-venda/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-010-precificacao-e-venda.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/010-precificacao-e-venda/arte.svg",
+    "dicas/010-precificacao-e-venda/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Calculadora de custo de impressão 3D",
+      "url": "https://wpcalc.com/pt/financas/calculadora-custo-impressao-3d/"
+    },
+    {
+      "titulo": "Guia de precificação de impressão 3D",
+      "url": "https://custo3d.com/blog/precificacao-de-impressao-3d-o-guia-definitivo-para-cobrar-certo"
+    }
+  ]
+}
