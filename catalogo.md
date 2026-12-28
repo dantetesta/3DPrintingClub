@@ -30,6 +30,8 @@
 
 | - | artigo | Secar filamento sem estragar o carretel: temperatura e tempo por material | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-secar-filamento-sem-estragar-carretel/ |
 
+| - | artigo | Filamento seco todo dia: armazenamento, caixa seca e rotina que melhora a impressão | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.

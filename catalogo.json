@@ -756,6 +756,49 @@
           "url": "https://wiki.bambulab.com/en/filament/beginner"
         }
       ]
+    },
+    {
+      "numero": null,
+      "tipo": "artigo",
+      "slug": "2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina",
+      "titulo": "Filamento seco todo dia: armazenamento, caixa seca e rotina que melhora a impressão",
+      "tema": "Filamentos",
+      "resumo": "Secar resolve o dia. Guardar bem resolve o mês. Veja como montar caixa hermética com sílica e higrômetro, imprimir nylon, TPU e PVA de dentro da caixa, usar AMS sem confiar só nele, etiquetar carretéis e criar uma rotina simples para o filamento continuar seco e a impressão continuar previsível.",
+      "palavras_chave": [
+        "filamento seco",
+        "umidade",
+        "caixa seca",
+        "caixa hermética",
+        "sílica",
+        "higrômetro",
+        "armazenamento de filamento",
+        "nylon",
+        "PA",
+        "TPU",
+        "PVA",
+        "AMS",
+        "secagem",
+        "stringing"
+      ],
+      "data_postagem": "2026-12-28",
+      "arte": "artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/capa.webp",
+      "pagina": "artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/",
+      "repostagens": [],
+      "imagens": [
+        "artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/capa.webp",
+        "artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Prusa Research, Drying filament",
+          "url": "https://help.prusa3d.com/article/drying-filament_332086"
+        },
+        {
+          "titulo": "Bambu Lab Wiki, Beginner guide to filaments usage",
+          "url": "https://wiki.bambulab.com/en/filament/beginner"
+        }
+      ]
     }
   ]
 }
