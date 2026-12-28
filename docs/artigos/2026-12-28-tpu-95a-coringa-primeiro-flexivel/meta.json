@@ -1,0 +1,64 @@
+{
+  "numero": null,
+  "tipo": "artigo",
+  "slug": "2026-12-28-tpu-95a-coringa-primeiro-flexivel",
+  "titulo": "TPU 95A, o coringa: o melhor primeiro filamento flexível",
+  "tema": "Filamentos",
+  "resumo": "O TPU 95A é o ponto de entrada mais seguro no mundo flexível. Veja onde ele brilha, onde ele decepciona, como secar, alimentar e fatiar sem transformar a peça em teia de fios, e como parede, preenchimento e geometria mudam a maciez sem trocar de carretel.",
+  "palavras_chave": [
+    "tpu 95a",
+    "shore 95a",
+    "filamento flexível",
+    "capa de celular",
+    "junta",
+    "pé antiderrapante",
+    "dobradiça viva",
+    "direct drive",
+    "bowden",
+    "secagem",
+    "stringing",
+    "retração"
+  ],
+  "data_postagem": "2026-12-28",
+  "arte": "artigos/2026-12-28-tpu-95a-coringa-primeiro-flexivel/arte.webp",
+  "pagina": "artigos/2026-12-28-tpu-95a-coringa-primeiro-flexivel/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-tpu-95a-coringa-primeiro-flexivel/",
+  "repostagens": [],
+  "imagens": [
+    "artigos/2026-12-28-tpu-95a-coringa-primeiro-flexivel/arte.webp"
+  ],
+  "referencias": [
+    {
+      "titulo": "Prusa Research, Flexible materials",
+      "url": "https://help.prusa3d.com/article/flexible-materials_2057"
+    },
+    {
+      "titulo": "Prusa Research, Prusament TPU 95A material guide",
+      "url": "https://help.prusa3d.com/article/prusament-tpu-95a-material-guide_899653"
+    },
+    {
+      "titulo": "Prusa Research, Drying filament",
+      "url": "https://help.prusa3d.com/article/drying-filament_332086"
+    },
+    {
+      "titulo": "Polymaker, Flexible TPU",
+      "url": "https://shop.polymaker.com/en-ca/collections/flexible-tpu"
+    },
+    {
+      "titulo": "UltiMaker, How to print with UltiMaker TPU 95A",
+      "url": "https://support.ultimaker.com/articles/Knowledge/1667337612195"
+    },
+    {
+      "titulo": "UltiMaker, What Are Flexible Filaments and Which One Should You Pick",
+      "url": "https://ultimaker.com/learn/what-are-flexible-filaments-and-which-one-should-you-choose/"
+    },
+    {
+      "titulo": "Bambu Lab Wiki, TPU Printing Guide for X2D",
+      "url": "https://wiki.bambulab.com/en/x2d/manual/tpu-printing-guide"
+    },
+    {
+      "titulo": "NinjaTek, Printing Guidelines",
+      "url": "https://ninjatek.com/support/printing-guidelines/"
+    }
+  ]
+}
