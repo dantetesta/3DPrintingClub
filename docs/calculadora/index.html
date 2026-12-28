@@ -23,44 +23,44 @@
 <h2>Dados da impressão</h2>
 
 <label>Preço do filamento (R$ por quilo)
-<input type="number" id="precoKg" value="120" min="0" step="0.01" inputmode="decimal">
+<input type="text" id="precoKg" value="R$ 120,00" data-mask="moeda" inputmode="numeric" autocomplete="off">
 <small>Quanto você pagou no rolo de 1 kg. Se comprou rolo de 500 g, dobre o valor.</small></label>
 
 <label>Filamento utilizado (gramas)
-<input type="number" id="gramas" value="50" min="0" step="0.1" inputmode="decimal">
+<input type="text" id="gramas" value="50" data-mask="decimal" inputmode="decimal" autocomplete="off">
 <small>O fatiador mostra esse número. Inclua suportes e a saia ou borda, se usar.</small></label>
 
 <label>Tempo de impressão (horas)
-<input type="number" id="horas" value="4" min="0" step="1" inputmode="numeric"></label>
+<input type="text" id="horas" value="4" data-mask="inteiro" data-max="999" inputmode="numeric" autocomplete="off"></label>
 
 <label>Tempo de impressão (minutos)
-<input type="number" id="minutos" value="30" min="0" max="59" step="1" inputmode="numeric">
+<input type="text" id="minutos" value="30" data-mask="inteiro" data-max="59" inputmode="numeric" autocomplete="off">
 <small>Tempo estimado pelo fatiador ou medido no relógio.</small></label>
 
 <label>Potência da impressora (watts)
-<input type="number" id="potencia" value="150" min="0" step="1" inputmode="numeric">
+<input type="text" id="potencia" value="150" data-mask="milhar" inputmode="numeric" autocomplete="off">
 <small>Potência média durante a impressão. Muitas impressoras de mesa ficam entre 100 W e 250 W em uso, abaixo do pico da fonte.</small></label>
 
 <label>Valor do kWh (R$)
-<input type="number" id="kwh" value="0.90" min="0" step="0.01" inputmode="decimal">
+<input type="text" id="kwh" value="R$ 0,90" data-mask="moeda" inputmode="numeric" autocomplete="off">
 <small>Valor de exemplo, editável. Confira na sua conta de luz: o preço do kWh varia por concessionária, impostos e bandeira tarifária.</small></label>
 
 <h2>Manutenção e desgaste</h2>
 
 <label>Custo de manutenção (R$ por hora)
-<input type="number" id="manutencaoHora" value="0.50" min="0" step="0.01" inputmode="decimal">
+<input type="text" id="manutencaoHora" value="R$ 0,50" data-mask="moeda" inputmode="numeric" autocomplete="off">
 <small>Reserva por hora para bico, tubo, correia, mesa e limpeza. Ajuste para a sua realidade: quem imprime todo dia reserva mais.</small></label>
 
 <label>Valor da impressora (R$)
-<input type="number" id="valorImpressora" value="2500" min="0" step="0.01" inputmode="decimal">
+<input type="text" id="valorImpressora" value="R$ 2.500,00" data-mask="moeda" inputmode="numeric" autocomplete="off">
 <small>Quanto custou ou quanto custaria repor a sua impressora hoje.</small></label>
 
 <label>Vida útil estimada (horas)
-<input type="number" id="vidaUtil" value="5000" min="1" step="100" inputmode="numeric">
+<input type="text" id="vidaUtil" value="5.000" data-mask="milhar" inputmode="numeric" autocomplete="off">
 <small>Quantas horas de impressão você espera tirar da máquina. O desgaste por impressão é o valor da impressora dividido por essa vida útil, vezes o tempo da impressão.</small></label>
 
 <label>Margem desejada sobre o custo (%)
-<input type="number" id="margem" value="100" min="0" step="1" inputmode="numeric">
+<input type="text" id="margem" value="100%" data-mask="percentual" data-max="1000" inputmode="numeric" autocomplete="off">
 <small>Opcional, para quem vende. Com 100%, o preço sugerido é o dobro do custo total.</small></label>
 </section>
 
@@ -101,7 +101,61 @@
 <footer>3D Printing Club · Comunidade de impressão 3D do Dante Testa</footer>
 <script>
 const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const num=id=>{const v=parseFloat(document.getElementById(id).value.replace(',','.'));return isNaN(v)||v<0?0:v;};
+const soDigitos=v=>String(v).replace(/\D/g,'');
+const fmtMilhar=n=>n.toLocaleString('pt-BR',{maximumFractionDigits:0});
+// Converte texto colado ou digitado em número, aceitando R$, vírgula e ponto.
+function parseDecimal(texto){
+  let t=String(texto).replace(/[^\d.,]/g,'');
+  if(!t) return 0;
+  if(t.includes(',')&&t.includes('.')) t=t.replace(/\./g,'').replace(',','.');
+  else if(t.includes(',')) t=t.replace(',','.');
+  else if(/^\d{1,3}(\.\d{3})+$/.test(t)) t=t.replace(/\./g,'');
+  const v=parseFloat(t);
+  return isNaN(v)||v<0?0:v;
+}
+// Lê o valor numérico real de cada campo conforme a máscara dele.
+function valorDoCampo(el){
+  const tipo=el.dataset.mask;
+  if(tipo==='moeda'){
+    const d=soDigitos(el.value).replace(/^0+(?=\d)/,'');
+    return d?parseInt(d,10)/100:0;
+  }
+  if(tipo==='decimal') return parseDecimal(el.value);
+  const d=soDigitos(el.value);
+  return d?parseInt(d,10):0;
+}
+const num=id=>valorDoCampo(document.getElementById(id));
+// Aplica a máscara enquanto digita ou cola, sem travar o apagar.
+function aplicarMascara(el){
+  const tipo=el.dataset.mask;
+  if(tipo==='moeda'){
+    const d=soDigitos(el.value).replace(/^0+(?=\d)/,'').slice(0,12);
+    el.value=d?fmt(parseInt(d,10)/100):'';
+  }else if(tipo==='decimal'){
+    let t=el.value.replace(/[^\d.,]/g,'');
+    const sep=Math.max(t.lastIndexOf(','),t.lastIndexOf('.'));
+    if(sep>=0){
+      const inteiro=soDigitos(t.slice(0,sep)).replace(/^0+(?=\d)/,'');
+      const fracao=soDigitos(t.slice(sep+1)).slice(0,2);
+      t=(inteiro?fmtMilhar(parseInt(inteiro,10)):'0')+','+fracao;
+    }else{
+      const d=soDigitos(t).replace(/^0+(?=\d)/,'').slice(0,7);
+      t=d?fmtMilhar(parseInt(d,10)):'';
+    }
+    el.value=t;
+  }else{
+    let d=soDigitos(el.value).replace(/^0+(?=\d)/,'');
+    let n=d?parseInt(d,10):null;
+    const max=el.dataset.max?parseInt(el.dataset.max,10):null;
+    if(n!==null&&max!==null&&n>max)n=max;
+    if(n===null) el.value='';
+    else if(tipo==='milhar') el.value=fmtMilhar(n);
+    else if(tipo==='percentual') el.value=n+'%';
+    else el.value=String(n);
+  }
+  // Mantém o cursor no fim, comportamento natural de máscara de centavos.
+  try{el.setSelectionRange(el.value.length,el.value.length);}catch(e){}
+}
 function calcular(){
   const precoKg=num('precoKg'),gramas=num('gramas'),tempo=num('horas')+num('minutos')/60;
   const potencia=num('potencia'),kwh=num('kwh'),manut=num('manutencaoHora');
@@ -122,6 +176,10 @@ function calcular(){
   const consumo=(potencia/1000*tempo).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
   document.getElementById('resumo').textContent='Resumo: '+gramas.toLocaleString('pt-BR')+' g de filamento em '+tempo.toLocaleString('pt-BR',{maximumFractionDigits:2})+' h de impressão, consumindo cerca de '+consumo+' kWh.';
 }
-document.querySelectorAll('.calc-form input').forEach(i=>i.addEventListener('input',calcular));
+document.querySelectorAll('.calc-form input').forEach(el=>{
+  el.addEventListener('input',()=>{aplicarMascara(el);calcular();});
+  el.addEventListener('focus',()=>el.select());
+  aplicarMascara(el);
+});
 calcular();
 </script></body></html>
