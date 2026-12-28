@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de custos de impressão 3D · 3D Printing Club</title>
+<meta name="description" content="Calcule o custo de cada impressão 3D: filamento, energia elétrica, manutenção e desgaste da impressora, com campos editáveis e resultado ao vivo.">
+<link rel="stylesheet" href="../assets/css/style.css"><link rel="icon" href="../assets/favicon.svg"></head><body>
+<div class="layout"><aside class="sidebar">
+<a class="logo" href="../">3D PRINTING <span>CLUB</span><small>Do primeiro filamento ao primeiro faturamento.</small></a>
+<nav class="nav">
+<a href="../">Início</a>
+<a href="../#dicas">Dicas</a>
+<a href="../#artigos">Artigos</a>
+<a href="./" class="ativo">Calculadora</a>
+<a href="../#catalogo">Catálogo</a>
+</nav>
+<div class="side-note">Dicas e artigos de impressão 3D, organizados para consultar quando quiser.</div>
+</aside>
+<main><div class="conteudo">
+<h1>Calculadora de custos de impressão 3D</h1>
+<p class="sub">Descubra quanto custa de verdade cada impressão: filamento, energia elétrica, manutenção e desgaste da impressora. Ajuste os campos com os seus números e o resultado muda na hora. Ferramenta gratuita do clube, sem cadastro.</p>
+
+<div class="calc">
+<section class="calc-form" aria-label="Dados da impressão">
+<h2>Dados da impressão</h2>
+
+<label>Preço do filamento (R$ por quilo)
+<input type="number" id="precoKg" value="120" min="0" step="0.01" inputmode="decimal">
+<small>Quanto você pagou no rolo de 1 kg. Se comprou rolo de 500 g, dobre o valor.</small></label>
+
+<label>Filamento utilizado (gramas)
+<input type="number" id="gramas" value="50" min="0" step="0.1" inputmode="decimal">
+<small>O fatiador mostra esse número. Inclua suportes e a saia ou borda, se usar.</small></label>
+
+<label>Tempo de impressão (horas)
+<input type="number" id="horas" value="4" min="0" step="1" inputmode="numeric"></label>
+
+<label>Tempo de impressão (minutos)
+<input type="number" id="minutos" value="30" min="0" max="59" step="1" inputmode="numeric">
+<small>Tempo estimado pelo fatiador ou medido no relógio.</small></label>
+
+<label>Potência da impressora (watts)
+<input type="number" id="potencia" value="150" min="0" step="1" inputmode="numeric">
+<small>Potência média durante a impressão. Muitas impressoras de mesa ficam entre 100 W e 250 W em uso, abaixo do pico da fonte.</small></label>
+
+<label>Valor do kWh (R$)
+<input type="number" id="kwh" value="0.90" min="0" step="0.01" inputmode="decimal">
+<small>Valor de exemplo, editável. Confira na sua conta de luz: o preço do kWh varia por concessionária, impostos e bandeira tarifária.</small></label>
+
+<h2>Manutenção e desgaste</h2>
+
+<label>Custo de manutenção (R$ por hora)
+<input type="number" id="manutencaoHora" value="0.50" min="0" step="0.01" inputmode="decimal">
+<small>Reserva por hora para bico, tubo, correia, mesa e limpeza. Ajuste para a sua realidade: quem imprime todo dia reserva mais.</small></label>
+
+<label>Valor da impressora (R$)
+<input type="number" id="valorImpressora" value="2500" min="0" step="0.01" inputmode="decimal">
+<small>Quanto custou ou quanto custaria repor a sua impressora hoje.</small></label>
+
+<label>Vida útil estimada (horas)
+<input type="number" id="vidaUtil" value="5000" min="1" step="100" inputmode="numeric">
+<small>Quantas horas de impressão você espera tirar da máquina. O desgaste por impressão é o valor da impressora dividido por essa vida útil, vezes o tempo da impressão.</small></label>
+
+<label>Margem desejada sobre o custo (%)
+<input type="number" id="margem" value="100" min="0" step="1" inputmode="numeric">
+<small>Opcional, para quem vende. Com 100%, o preço sugerido é o dobro do custo total.</small></label>
+</section>
+
+<section class="calc-resultado" aria-label="Resultado">
+<h2>Custo desta impressão</h2>
+<div class="linha"><span>🧵 Filamento</span><strong id="cFilamento">R$ 0,00</strong></div>
+<div class="linha"><span>⚡ Energia elétrica</span><strong id="cEnergia">R$ 0,00</strong></div>
+<div class="linha"><span>🔧 Manutenção</span><strong id="cManutencao">R$ 0,00</strong></div>
+<div class="linha"><span>🖨️ Desgaste da impressora</span><strong id="cDesgaste">R$ 0,00</strong></div>
+<div class="linha total"><span>Total estimado</span><strong id="cTotal">R$ 0,00</strong></div>
+<div class="linha"><span>Custo por hora de impressão</span><strong id="cHora">R$ 0,00</strong></div>
+<div class="linha"><span>Custo por grama impressa</span><strong id="cGrama">R$ 0,00</strong></div>
+<div class="linha preco"><span>Preço sugerido com a margem</span><strong id="cPreco">R$ 0,00</strong></div>
+<p class="sub" id="resumo"></p>
+</section>
+</div>
+
+<h2>Como cada conta é feita</h2>
+<ul>
+<li><strong>Filamento:</strong> preço do quilo dividido por 1.000, vezes as gramas usadas.</li>
+<li><strong>Energia:</strong> potência em watts dividida por 1.000 vira quilowatts. Quilowatts vezes horas de impressão dá o consumo em kWh, que multiplicado pelo valor do kWh dá o custo.</li>
+<li><strong>Manutenção:</strong> reserva por hora vezes o tempo de impressão.</li>
+<li><strong>Desgaste:</strong> valor da impressora dividido pela vida útil em horas, vezes o tempo de impressão. É a depreciação da máquina em cada peça.</li>
+</ul>
+
+<div class="check">
+<h3>Dicas de uso</h3>
+<ul>
+<li>Pegue gramas e tempo direto do fatiador, são os dois números que mais pesam.</li>
+<li>Confira o kWh na sua conta de luz, somando energia, distribuição e impostos por kWh consumido.</li>
+<li>Peça que falhou também custou: quem vende deve embutir uma folga para falhas e retrabalho.</li>
+<li>Não esqueça embalagem, entrega, taxas de marketplace e o seu tempo de acabamento na hora de fechar o preço final.</li>
+</ul>
+</div>
+
+<p>Quer transformar custo em preço de venda com margem saudável? Leia a <a href="../dicas/010-precificacao-e-venda/">Dica 10: Precificação e venda, do hobby ao faturamento</a>.</p>
+</div></main></div>
+<footer>3D Printing Club · Comunidade de impressão 3D do Dante Testa</footer>
+<script>
+const fmt=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const num=id=>{const v=parseFloat(document.getElementById(id).value.replace(',','.'));return isNaN(v)||v<0?0:v;};
+function calcular(){
+  const precoKg=num('precoKg'),gramas=num('gramas'),tempo=num('horas')+num('minutos')/60;
+  const potencia=num('potencia'),kwh=num('kwh'),manut=num('manutencaoHora');
+  const valorImp=num('valorImpressora'),vida=Math.max(1,num('vidaUtil')),margem=num('margem');
+  const cFil=precoKg/1000*gramas;
+  const cEne=potencia/1000*tempo*kwh;
+  const cMan=manut*tempo;
+  const cDes=valorImp/vida*tempo;
+  const total=cFil+cEne+cMan+cDes;
+  document.getElementById('cFilamento').textContent=fmt(cFil);
+  document.getElementById('cEnergia').textContent=fmt(cEne);
+  document.getElementById('cManutencao').textContent=fmt(cMan);
+  document.getElementById('cDesgaste').textContent=fmt(cDes);
+  document.getElementById('cTotal').textContent=fmt(total);
+  document.getElementById('cHora').textContent=fmt(tempo>0?total/tempo:0);
+  document.getElementById('cGrama').textContent=fmt(gramas>0?total/gramas:0);
+  document.getElementById('cPreco').textContent=fmt(total*(1+margem/100));
+  const consumo=(potencia/1000*tempo).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+  document.getElementById('resumo').textContent='Resumo: '+gramas.toLocaleString('pt-BR')+' g de filamento em '+tempo.toLocaleString('pt-BR',{maximumFractionDigits:2})+' h de impressão, consumindo cerca de '+consumo+' kWh.';
+}
+document.querySelectorAll('.calc-form input').forEach(i=>i.addEventListener('input',calcular));
+calcular();
+</script></body></html>
