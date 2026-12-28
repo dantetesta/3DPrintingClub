@@ -14,6 +14,7 @@
 | 8 | dica | Preenchimento e paredes Resistência sem desperdício | Qualidade | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/008-preenchimento-e-paredes/ |
 | 9 | dica | Manutenção preventiva Impressora confiável todo dia | Manutenção | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/009-manutencao-preventiva/ |
 | 10 | dica | Precificação e venda Do hobby ao faturamento | Negócios | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/ |
+| 11 | dica | Empenamento (warp) Cantos levantando da mesa | Processo | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/dicas/011-empenamento-warp/ |
 | - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
 
 | - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |

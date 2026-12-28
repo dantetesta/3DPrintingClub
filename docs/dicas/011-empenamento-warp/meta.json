@@ -1,0 +1,37 @@
+{
+  "numero": 11,
+  "tipo": "dica",
+  "slug": "empenamento-warp",
+  "titulo": "Empenamento (warp) Cantos levantando da mesa",
+  "tema": "Processo",
+  "resumo": "Quando os cantos da peça sobem durante a impressão, o problema costuma ser contração térmica vencendo a aderência. A correção segue uma ordem simples e barata.",
+  "palavras_chave": [
+    "empenamento",
+    "warp",
+    "cantos levantando",
+    "descolando",
+    "brim",
+    "aderência",
+    "contração"
+  ],
+  "data_postagem": "2026-12-28",
+  "arte": "dicas/011-empenamento-warp/arte.svg",
+  "pagina": "dicas/011-empenamento-warp/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/011-empenamento-warp/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-011-empenamento-warp.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/011-empenamento-warp/arte.svg",
+    "dicas/011-empenamento-warp/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Empenamento, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/warping_2011"
+    },
+    {
+      "titulo": "Peça empenando ou descolando, Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/filament-acc/filament/print-quality/warping-falling-off-collapsing"
+    }
+  ]
+}
