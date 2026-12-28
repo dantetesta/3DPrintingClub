@@ -1,0 +1,44 @@
+{
+  "numero": null,
+  "tipo": "artigo",
+  "slug": "2026-12-28-umidade-filamento-defeito-imita-perfil",
+  "titulo": "Umidade no filamento: o defeito que imita problema de perfil",
+  "tema": "Filamentos",
+  "resumo": "Antes de mexer em retração, temperatura e velocidade, aprenda a reconhecer quando o defeito vem da água no carretel. Diagnóstico por sintoma e por material, teste antes e depois da secagem e os casos em que o problema não é umidade.",
+  "palavras_chave": [
+    "umidade",
+    "filamento úmido",
+    "secagem",
+    "estalo",
+    "bolha",
+    "stringing",
+    "adesão entre camadas",
+    "PLA",
+    "PETG",
+    "TPU",
+    "ABS",
+    "ASA",
+    "nylon",
+    "PA",
+    "PVA",
+    "diagnóstico"
+  ],
+  "data_postagem": "2026-12-28",
+  "arte": "artigos/2026-12-28-umidade-filamento-defeito-imita-perfil/arte.webp",
+  "pagina": "artigos/2026-12-28-umidade-filamento-defeito-imita-perfil/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-umidade-filamento-defeito-imita-perfil/",
+  "repostagens": [],
+  "imagens": [
+    "artigos/2026-12-28-umidade-filamento-defeito-imita-perfil/arte.webp"
+  ],
+  "referencias": [
+    {
+      "titulo": "Prusa Research, Drying filament",
+      "url": "https://help.prusa3d.com/article/drying-filament_332086"
+    },
+    {
+      "titulo": "Bambu Lab Wiki, Beginner guide to filaments usage",
+      "url": "https://wiki.bambulab.com/en/filament/beginner"
+    }
+  ]
+}

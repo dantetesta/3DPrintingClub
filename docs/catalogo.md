@@ -14,6 +14,7 @@
 | 8 | dica | Preenchimento e paredes Resistência sem desperdício | Qualidade | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/008-preenchimento-e-paredes/ |
 | 9 | dica | Manutenção preventiva Impressora confiável todo dia | Manutenção | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/009-manutencao-preventiva/ |
 | 10 | dica | Precificação e venda Do hobby ao faturamento | Negócios | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/ |
+| 11 | dica | Empenamento (warp) Cantos levantando da mesa | Processo | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/dicas/011-empenamento-warp/ |
 | - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
 
 | - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
@@ -22,6 +23,10 @@
 | - | artigo | TPU sem mistério: qual dureza Shore escolher para cada peça | Filamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/ |
 
 | - | artigo | TPU 95A, o coringa: o melhor primeiro filamento flexível | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-tpu-95a-coringa-primeiro-flexivel/ |
+
+| - | artigo | Modelagem 3D para impressão: Tinkercad, Fusion ou Blender? | Modelagem | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/ |
+
+| - | artigo | Umidade no filamento: o defeito que imita problema de perfil | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-umidade-filamento-defeito-imita-perfil/ |
 
 ## Regra de repostagem
 
