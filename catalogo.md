@@ -16,6 +16,9 @@
 | 10 | dica | Precificação e venda Do hobby ao faturamento | Negócios | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/ |
 | - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
 
+| - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
+| - | artigo | Primeira impressora 3D: qual comprar hoje | Equipamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/primeira-impressora/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.

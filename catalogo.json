@@ -408,6 +408,45 @@
       "repostagens": [],
       "imagens": [],
       "referencias": []
+    },
+    {
+      "numero": null,
+      "tipo": "ferramenta",
+      "slug": "glossario",
+      "titulo": "Glossário da impressão 3D",
+      "tema": "Ferramentas",
+      "resumo": "74 termos mais usados da impressão 3D em linguagem simples, com busca e filtro por categoria.",
+      "palavras_chave": [
+        "glossário",
+        "termos",
+        "fatiador",
+        "purga",
+        "shore",
+        "iniciante"
+      ],
+      "data_postagem": "2026-12-27",
+      "pagina": "glossario/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/glossario/",
+      "repostagens": []
+    },
+    {
+      "numero": null,
+      "tipo": "artigo",
+      "slug": "primeira-impressora",
+      "titulo": "Primeira impressora 3D: qual comprar hoje",
+      "tema": "Equipamentos",
+      "resumo": "Kobra X, Bambu Lab A1 e A1 Mini, Creality e Flashforge comparadas por perfil de iniciante no Brasil.",
+      "palavras_chave": [
+        "primeira impressora",
+        "kobra x",
+        "bambu lab a1",
+        "custo benefício",
+        "qual comprar"
+      ],
+      "data_postagem": "2026-12-27",
+      "pagina": "primeira-impressora/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/primeira-impressora/",
+      "repostagens": []
     }
   ]
 }
