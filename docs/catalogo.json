@@ -401,6 +401,43 @@
       ]
     },
     {
+      "numero": 12,
+      "tipo": "dica",
+      "slug": "bico-entupido",
+      "titulo": "Bico entupido? Desentupa sem trocar peça à toa",
+      "tema": "Manutenção",
+      "resumo": "Extrusão fraca, falhas na peça ou nada saindo do bico nem sempre pedem peça nova. Diagnosticar na ordem certa resolve a maioria dos entupimentos com segurança.",
+      "palavras_chave": [
+        "bico entupido",
+        "entupimento",
+        "cold pull",
+        "agulha de limpeza",
+        "extrusão fraca",
+        "subextrusão",
+        "hotend"
+      ],
+      "data_postagem": "2026-12-28",
+      "arte": "dicas/012-bico-entupido/arte.svg",
+      "pagina": "dicas/012-bico-entupido/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/012-bico-entupido/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-012-bico-entupido.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/012-bico-entupido/arte.svg",
+        "dicas/012-bico-entupido/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Bico ou hotend entupido, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/clogged-nozzle-hotend-mk3-5-s-mk3s-mk2-5s_2008"
+        },
+        {
+          "titulo": "Entupimento na impressão, Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/filament-acc/filament/print-quality/clog"
+        }
+      ]
+    },
+    {
       "numero": null,
       "tipo": "artigo",
       "slug": "2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica",
