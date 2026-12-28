@@ -1,0 +1,79 @@
+{
+  "numero": null,
+  "tipo": "artigo",
+  "slug": "2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher",
+  "titulo": "TPU sem mistério: qual dureza Shore escolher para cada peça",
+  "tema": "Filamentos",
+  "resumo": "TPU não é um material só. Entenda a escala Shore, compare 75A, 85A, 90A, 95A, 98A e os tipos firmes em Shore D, escolha pela aplicação e comece com configurações seguras, sempre dentro da faixa do fabricante do seu carretel.",
+  "palavras_chave": [
+    "tpu",
+    "shore a",
+    "shore d",
+    "filamento flexível",
+    "dureza",
+    "75a",
+    "85a",
+    "90a",
+    "95a",
+    "98a",
+    "tpu hf",
+    "tpu para ams",
+    "vedação",
+    "amortecimento",
+    "capa de celular"
+  ],
+  "data_postagem": "2026-12-27",
+  "arte": "artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/arte.webp",
+  "pagina": "artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/",
+  "repostagens": [],
+  "imagens": [
+    "artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/arte.webp"
+  ],
+  "referencias": [
+    {
+      "titulo": "Prusa Research, Flexible materials",
+      "url": "https://help.prusa3d.com/article/flexible-materials_2057"
+    },
+    {
+      "titulo": "Prusa Research, Prusament TPU 95A material guide",
+      "url": "https://help.prusa3d.com/article/prusament-tpu-95a-material-guide_899653"
+    },
+    {
+      "titulo": "Prusa Research, Drying filament",
+      "url": "https://help.prusa3d.com/article/drying-filament_332086"
+    },
+    {
+      "titulo": "Bambu Lab Wiki, TPU Printing Guide for X2D",
+      "url": "https://wiki.bambulab.com/en/x2d/manual/tpu-printing-guide"
+    },
+    {
+      "titulo": "Bambu Lab, TPU 85A e TPU 90A",
+      "url": "https://us.store.bambulab.com/products/tpu-85a-tpu-90a"
+    },
+    {
+      "titulo": "Bambu Lab, TPU for AMS",
+      "url": "https://us.store.bambulab.com/products/tpu-for-ams?id=43059884654728&skr=yes"
+    },
+    {
+      "titulo": "Polymaker, Flexible TPU",
+      "url": "https://shop.polymaker.com/en-ca/collections/flexible-tpu"
+    },
+    {
+      "titulo": "NinjaTek, Printing Guidelines",
+      "url": "https://ninjatek.com/support/printing-guidelines/"
+    },
+    {
+      "titulo": "NinjaTek, Compare Filaments",
+      "url": "https://ninjatek.com/shop/compare-filaments/?compare%5B%5D=ninjaflex&compare%5B%5D=chinchilla&compare%5B%5D=cheetah&compare%5B%5D=armadillo&compare%5B%5D=eel"
+    },
+    {
+      "titulo": "UltiMaker, What Are Flexible Filaments and Which One Should You Pick",
+      "url": "https://ultimaker.com/learn/what-are-flexible-filaments-and-which-one-should-you-choose/"
+    },
+    {
+      "titulo": "UltiMaker, How to print with UltiMaker TPU 95A",
+      "url": "https://support.ultimaker.com/articles/Knowledge/1667337612195"
+    }
+  ]
+}

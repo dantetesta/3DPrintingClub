@@ -1,0 +1,26 @@
+# Catálogo 3D Printing Club
+
+Índice consultável de todas as dicas e artigos postados no grupo.
+
+| Nº | Tipo | Título | Tema | Data | Página |
+|---|---|---|---|---|---|
+| 1 | dica | PLA, PETG ou ABS? Qual filamento escolher para começar | Filamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/001-pla-petg-ou-abs/ |
+| 2 | dica | Primeira camada perfeita Nivelamento, bico e aderência | Processo | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/002-primeira-camada-perfeita/ |
+| 3 | dica | Filamento úmido? Sinais, secagem e armazenamento | Filamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/003-filamento-umido/ |
+| 4 | dica | Temperatura certa Torre de temperatura sem chute | Processo | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/004-temperatura-certa/ |
+| 5 | dica | Retração e stringing Acabe com os fios na peça | Processo | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/005-retracao-e-stringing/ |
+| 6 | dica | Suportes sem sofrimento Orientação, tipo e remoção limpa | Processo | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/006-suportes-sem-sofrimento/ |
+| 7 | dica | Velocidade e camada Qualidade sem perder o dia inteiro | Qualidade | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/007-velocidade-e-camada/ |
+| 8 | dica | Preenchimento e paredes Resistência sem desperdício | Qualidade | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/008-preenchimento-e-paredes/ |
+| 9 | dica | Manutenção preventiva Impressora confiável todo dia | Manutenção | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/009-manutencao-preventiva/ |
+| 10 | dica | Precificação e venda Do hobby ao faturamento | Negócios | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/ |
+| - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
+
+| - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
+| - | artigo | Primeira impressora 3D: qual comprar hoje | Equipamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/primeira-impressora/ |
+
+| - | artigo | TPU sem mistério: qual dureza Shore escolher para cada peça | Filamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/ |
+
+## Regra de repostagem
+
+Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.

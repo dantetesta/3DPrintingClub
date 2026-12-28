@@ -19,6 +19,8 @@
 | - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
 | - | artigo | Primeira impressora 3D: qual comprar hoje | Equipamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/primeira-impressora/ |
 
+| - | artigo | TPU sem mistério: qual dureza Shore escolher para cada peça | Filamentos | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-tpu-sem-misterio-qual-dureza-shore-escolher/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.
