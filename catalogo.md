@@ -23,6 +23,8 @@
 
 | - | artigo | TPU 95A, o coringa: o melhor primeiro filamento flexível | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-tpu-95a-coringa-primeiro-flexivel/ |
 
+| - | artigo | Modelagem 3D para impressão: Tinkercad, Fusion ou Blender? | Modelagem | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.

@@ -2,7 +2,7 @@
   "projeto": "3D Printing Club",
   "site": "https://dantetesta.github.io/3DPrintingClub",
   "repositorio": "https://github.com/dantetesta/3DPrintingClub",
-  "atualizado_em": "2026-12-27",
+  "atualizado_em": "2026-12-28",
   "itens": [
     {
       "numero": 1,
@@ -590,6 +590,46 @@
           "url": "https://ninjatek.com/support/printing-guidelines/"
         }
       ]
+    },
+    {
+      "arte": "artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/capa.svg",
+      "data_postagem": "2026-12-28",
+      "imagens": [
+        "artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/capa.svg",
+        "artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/diagrama.svg"
+      ],
+      "numero": null,
+      "pagina": "artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/index.html",
+      "palavras_chave": [
+        "modelagem 3d",
+        "tinkercad",
+        "fusion",
+        "blender",
+        "cad",
+        "stl",
+        "peça sob medida"
+      ],
+      "referencias": [
+        {
+          "titulo": "Tinkercad oficial: como projetar e imprimir um vaso em 3D",
+          "url": "https://www.tinkercad.com/blog/how-do-i-design-3d-print-a-planter"
+        },
+        {
+          "titulo": "Autodesk oficial: Fusion para uso pessoal e suas regras",
+          "url": "https://www.autodesk.com/products/fusion-360/personal"
+        },
+        {
+          "titulo": "Blender oficial: recursos de modelagem",
+          "url": "https://www.blender.org/features/modeling/"
+        }
+      ],
+      "repostagens": [],
+      "resumo": "Quem só imprime arquivo dos outros depende do catálogo alheio. Veja qual programa de modelagem combina com o seu momento: Tinkercad para começar, Fusion para peça técnica e Blender para forma orgânica.",
+      "slug": "2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender",
+      "tema": "Modelagem",
+      "tipo": "artigo",
+      "titulo": "Modelagem 3D para impressão: Tinkercad, Fusion ou Blender?",
+      "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-modelagem-3d-tinkercad-fusion-ou-blender/"
     }
   ]
 }

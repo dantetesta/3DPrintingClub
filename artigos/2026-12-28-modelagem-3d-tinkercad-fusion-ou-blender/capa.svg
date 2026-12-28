@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fff7ed"/>
+<rect x="0" y="0" width="1200" height="14" fill="#f97316"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="70" y="130" font-size="34" font-weight="bold" fill="#f97316">3D PRINTING CLUB · ARTIGO DO DIA</text>
+<text x="70" y="225" font-size="72" font-weight="bold" fill="#111827">Modelagem 3D</text>
+<text x="70" y="310" font-size="72" font-weight="bold" fill="#111827">para impressão</text>
+<text x="70" y="395" font-size="40" fill="#374151">Tinkercad, Fusion ou Blender?</text>
+<text x="70" y="460" font-size="30" fill="#6b7280">A ferramenta certa para cada tipo de peça,</text>
+<text x="70" y="505" font-size="30" fill="#6b7280">do primeiro chaveiro à escultura.</text>
+</g>
+<g stroke="#111827" stroke-width="5" stroke-linejoin="round">
+<polygon points="880,150 1010,220 1010,370 880,440 750,370 750,220" fill="#fdba74"/>
+<polygon points="880,150 1010,220 880,290 750,220" fill="#ffedd5"/>
+<polygon points="880,290 1010,220 1010,370 880,440" fill="#fb923c"/>
+<polygon points="880,290 750,220 750,370 880,440" fill="#f97316"/>
+</g>
+<g fill="none" stroke="#111827" stroke-width="4">
+<circle cx="880" cy="150" r="12" fill="#ffffff"/>
+<circle cx="1010" cy="220" r="12" fill="#ffffff"/>
+<circle cx="750" cy="220" r="12" fill="#ffffff"/>
+<circle cx="880" cy="290" r="12" fill="#ffffff"/>
+<circle cx="880" cy="440" r="12" fill="#ffffff"/>
+</g>
+<line x1="880" y1="150" x2="880" y2="70" stroke="#2563eb" stroke-width="6"/>
+<polygon points="880,45 862,82 898,82" fill="#2563eb"/>
+<line x1="1010" y1="370" x2="1090" y2="410" stroke="#16a34a" stroke-width="6"/>
+<polygon points="1115,425 1072,425 1092,392" fill="#16a34a"/>
+<line x1="750" y1="370" x2="670" y2="410" stroke="#dc2626" stroke-width="6"/>
+<polygon points="645,425 688,425 668,392" fill="#dc2626"/>
+</svg>
