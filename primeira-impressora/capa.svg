@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#ffffff"/>
+<rect x="0" y="0" width="1080" height="26" fill="#e85d04"/>
+<text x="70" y="130" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="bold" fill="#e85d04" letter-spacing="4">3D PRINTING CLUB</text>
+<text x="70" y="250" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="bold" fill="#14213d">Primeira</text>
+<text x="70" y="355" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="bold" fill="#14213d">impressora 3D</text>
+<text x="70" y="445" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="bold" fill="#e85d04">qual comprar hoje</text>
+<g stroke="#14213d" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M640 820 V560 H940 V820"/>
+  <path d="M600 850 H980"/>
+  <path d="M640 640 H940"/>
+  <rect x="755" y="610" width="70" height="60" rx="10" fill="#e85d04" stroke="none"/>
+  <path d="M790 670 V730" stroke="#e85d04"/>
+  <path d="M720 820 L760 740 H820 L860 820" fill="#f4f6fb"/>
+</g>
+<circle cx="790" cy="745" r="14" fill="#e85d04"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="bold">
+  <rect x="70" y="540" width="300" height="72" rx="36" fill="#14213d"/>
+  <text x="105" y="588" fill="#ffffff">Kobra X</text>
+  <rect x="70" y="640" width="390" height="72" rx="36" fill="#e85d04"/>
+  <text x="105" y="688" fill="#ffffff">Bambu Lab A1</text>
+  <rect x="70" y="740" width="330" height="72" rx="36" fill="#14213d"/>
+  <text x="105" y="788" fill="#ffffff">A1 Mini</text>
+</g>
+<text x="70" y="950" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#3a4452">Creality e Flashforge comparadas</text>
+<text x="70" y="1005" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#3a4452">por perfil de iniciante no Brasil</text>
+</svg>
