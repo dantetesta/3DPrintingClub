@@ -28,6 +28,8 @@
 
 | - | artigo | Umidade no filamento: o defeito que imita problema de perfil | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-umidade-filamento-defeito-imita-perfil/ |
 
+| - | artigo | Secar filamento sem estragar o carretel: temperatura e tempo por material | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-secar-filamento-sem-estragar-carretel/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.

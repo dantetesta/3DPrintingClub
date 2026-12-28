@@ -1,0 +1,43 @@
+{
+  "numero": null,
+  "tipo": "artigo",
+  "slug": "2026-12-28-secar-filamento-sem-estragar-carretel",
+  "titulo": "Secar filamento sem estragar o carretel: temperatura e tempo por material",
+  "tema": "Filamentos",
+  "resumo": "Secar filamento não é jogar o carretel no forno e torcer. Veja como usar secadora, forno de convecção e mesa aquecida quando o fabricante permite, com temperatura e tempo por material, limite do carretel, riscos do forno de cozinha e do micro-ondas, e o jeito certo de resfriar e guardar depois.",
+  "palavras_chave": [
+    "secar filamento",
+    "umidade",
+    "secadora de filamento",
+    "forno de convecção",
+    "PLA",
+    "PETG",
+    "TPU",
+    "ASA",
+    "ABS",
+    "nylon",
+    "PA",
+    "PC",
+    "PVA",
+    "carretel",
+    "armazenamento"
+  ],
+  "data_postagem": "2026-12-28",
+  "arte": "artigos/2026-12-28-secar-filamento-sem-estragar-carretel/arte.webp",
+  "pagina": "artigos/2026-12-28-secar-filamento-sem-estragar-carretel/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-secar-filamento-sem-estragar-carretel/",
+  "repostagens": [],
+  "imagens": [
+    "artigos/2026-12-28-secar-filamento-sem-estragar-carretel/arte.webp"
+  ],
+  "referencias": [
+    {
+      "titulo": "Prusa Research, Drying filament",
+      "url": "https://help.prusa3d.com/article/drying-filament_332086"
+    },
+    {
+      "titulo": "Bambu Lab Wiki, Beginner guide to filaments usage",
+      "url": "https://wiki.bambulab.com/en/filament/beginner"
+    }
+  ]
+}
