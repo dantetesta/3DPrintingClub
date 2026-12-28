@@ -382,6 +382,32 @@
       "pagina": "artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/index.html",
       "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/",
       "repostagens": []
+    },
+    {
+      "numero": 0,
+      "tipo": "ferramenta",
+      "slug": "calculadora-de-custos",
+      "titulo": "Calculadora de custos de impressão 3D",
+      "tema": "Negócios",
+      "resumo": "Filamento, energia elétrica, manutenção e desgaste da impressora por impressão, com campos editáveis e resultado ao vivo.",
+      "palavras_chave": [
+        "calculadora",
+        "custo",
+        "preço",
+        "precificação",
+        "kwh",
+        "energia",
+        "filamento",
+        "desgaste",
+        "manutenção"
+      ],
+      "data_postagem": "2026-12-27",
+      "arte": "dicas/010-precificacao-e-venda/arte.svg",
+      "pagina": "calculadora/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/calculadora/",
+      "repostagens": [],
+      "imagens": [],
+      "referencias": []
     }
   ]
 }
