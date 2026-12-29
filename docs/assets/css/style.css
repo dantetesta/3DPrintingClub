@@ -91,7 +91,7 @@ body{background:radial-gradient(900px 460px at 88% -120px,rgba(242,106,27,.16),t
 main{max-width:1220px;margin:0 auto;padding:34px 22px 74px}
 .conteudo{max-width:980px;margin:0 auto}
 article{max-width:980px;background:#fff;border:1px solid #dbe4f0;border-radius:30px;padding:38px;box-shadow:0 24px 60px rgba(11,31,58,.10)}
-article img.arte,article>img:first-of-type{width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:24px;border:0;box-shadow:0 20px 48px rgba(11,31,58,.16)}
+article img.arte,article>img:first-of-type{width:100%;height:auto;max-height:560px;object-fit:contain;background:#fff;border-radius:24px;border:0;box-shadow:0 20px 48px rgba(11,31,58,.16)}
 article h1{font-size:clamp(2.1rem,4vw,3.4rem);letter-spacing:-.035em;line-height:1.12}
 article h2{border-bottom:0;color:#0b1f3a;margin-top:38px}
 .lead,.sub{color:#5b6b82}
