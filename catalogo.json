@@ -438,6 +438,45 @@
       ]
     },
     {
+      "numero": 13,
+      "tipo": "dica",
+      "slug": "calibracao-de-fluxo",
+      "titulo": "Fluxo certo: calibre e acerte a parede da peça",
+      "tema": "Qualidade",
+      "resumo": "Topo áspero, linhas com falhas ou peça fora da medida podem ser fluxo demais ou de menos. Calibrar por filamento transforma esse ajuste em número guardado, não em chute.",
+      "palavras_chave": [
+        "calibração de fluxo",
+        "fluxo",
+        "flow rate",
+        "multiplicador de extrusão",
+        "sobre extrusão",
+        "subextrusão",
+        "parede",
+        "paquímetro",
+        "topo áspero"
+      ],
+      "data_postagem": "2026-12-28",
+      "arte": "dicas/013-calibracao-de-fluxo/arte.svg",
+      "pagina": "dicas/013-calibracao-de-fluxo/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/013-calibracao-de-fluxo/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-013-calibracao-de-fluxo.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/013-calibracao-de-fluxo/arte.svg",
+        "dicas/013-calibracao-de-fluxo/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Calibração do multiplicador de extrusão, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/extrusion-multiplier-calibration_2257"
+        },
+        {
+          "titulo": "Calibração de fluxo no Bambu Studio, Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/software/bambu-studio/calibration_flow_rate"
+        }
+      ]
+    },
+    {
       "numero": null,
       "tipo": "artigo",
       "slug": "2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica",
