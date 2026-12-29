@@ -1,0 +1,43 @@
+{
+  "numero": null,
+  "tipo": "artigo",
+  "slug": "2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale",
+  "titulo": "Resina ou filamento? Quando cada tecnologia vale a pena",
+  "tema": "Tecnologia",
+  "resumo": "Filamento ganha em custo, tamanho e peça funcional. Resina ganha em detalhe, superfície lisa e precisão. Veja como escolher pela peça, e não pelo modismo, incluindo o custo escondido do pós-processamento.",
+  "palavras_chave": [
+    "resina",
+    "filamento",
+    "fdm",
+    "sla",
+    "msla",
+    "miniatura",
+    "detalhe",
+    "custo",
+    "pós-processamento",
+    "segurança"
+  ],
+  "data_postagem": "2026-12-29",
+  "arte": "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/capa.svg",
+  "pagina": "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/",
+  "repostagens": [],
+  "imagens": [
+    "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/capa.svg",
+    "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Formlabs oficial: quando escolher SLA ou FDM",
+      "url": "https://formlabs.com/global/blog/when-to-choose-sla-vs-fdm/"
+    },
+    {
+      "titulo": "Formlabs oficial: segurança na impressão em resina, perguntas frequentes",
+      "url": "https://formlabs.com/blog/resin-safety-resin-terms-faq/"
+    },
+    {
+      "titulo": "Formlabs oficial: segurança com produtos SLA",
+      "url": "https://formlabs.com/global/support/Safety-Formlabs-SLA-printers/"
+    }
+  ]
+}

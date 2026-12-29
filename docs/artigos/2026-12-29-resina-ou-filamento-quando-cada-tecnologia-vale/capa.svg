@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fff7ed"/><rect width="1200" height="14" fill="#f97316"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="70" y="125" font-size="34" font-weight="bold" fill="#f97316">3D PRINTING CLUB · ARTIGO DO DIA</text>
+<text x="70" y="225" font-size="76" font-weight="bold" fill="#111827">Resina ou</text>
+<text x="70" y="315" font-size="76" font-weight="bold" fill="#111827">filamento?</text>
+<text x="70" y="405" font-size="38" fill="#374151">Quando cada tecnologia vale a pena</text>
+<text x="70" y="470" font-size="29" fill="#6b7280">Detalhe e superfície lisa de um lado.</text>
+<text x="70" y="515" font-size="29" fill="#6b7280">Custo, tamanho e força do outro.</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="760" y="120" width="170" height="300" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="5"/>
+<text x="845" y="175" font-size="30" font-weight="bold" fill="#111827">RESINA</text>
+<polygon points="845,215 895,270 845,360 795,270" fill="#60a5fa" stroke="#111827" stroke-width="4"/>
+<text x="845" y="400" font-size="23" fill="#1e40af">detalhe fino</text>
+<rect x="965" y="120" width="170" height="300" rx="18" fill="#ffedd5" stroke="#f97316" stroke-width="5"/>
+<text x="1050" y="175" font-size="26" font-weight="bold" fill="#111827">FILAMENTO</text>
+<circle cx="1050" cy="290" r="62" fill="none" stroke="#111827" stroke-width="10"/>
+<circle cx="1050" cy="290" r="24" fill="#ffffff" stroke="#111827" stroke-width="5"/>
+<text x="1050" y="400" font-size="23" fill="#9a3412">peça funcional</text>
+</g></svg>

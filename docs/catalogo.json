@@ -477,6 +477,49 @@
       ]
     },
     {
+      "numero": 14,
+      "tipo": "dica",
+      "slug": "pontes-e-balancos",
+      "titulo": "Pontes e balanços: imprima no ar sem cair",
+      "tema": "Processo",
+      "resumo": "Ponte atravessa o vão no ar e balanço avança camada a camada para fora. Com resfriamento, velocidade e orientação certos, os dois saem limpos, muitas vezes sem suporte.",
+      "palavras_chave": [
+        "ponte",
+        "bridging",
+        "balanço",
+        "overhang",
+        "sem suporte",
+        "resfriamento",
+        "ventoinha",
+        "ponte caindo",
+        "superfície inferior"
+      ],
+      "data_postagem": "2026-12-29",
+      "arte": "dicas/014-pontes-e-balancos/arte.svg",
+      "pagina": "dicas/014-pontes-e-balancos/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/014-pontes-e-balancos/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-014-pontes-e-balancos.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/014-pontes-e-balancos/arte.svg",
+        "dicas/014-pontes-e-balancos/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Pontes ruins e como corrigir, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/poor-bridging_1802?product=core-one"
+        },
+        {
+          "titulo": "Como imprimir balanços, Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/filament-acc/filament/print-quality/overhang"
+        },
+        {
+          "titulo": "Como melhorar a qualidade de pontes no Bambu Studio, Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/software/bambu-studio/parameter/bridge"
+        }
+      ]
+    },
+    {
       "numero": null,
       "tipo": "artigo",
       "slug": "2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica",
@@ -912,6 +955,49 @@
       "tipo": "artigo",
       "titulo": "Claude 3D Builds: descreva, teste e imprima o objeto",
       "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-29-claude-3d-builds/"
+    },
+    {
+      "numero": null,
+      "tipo": "artigo",
+      "slug": "2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale",
+      "titulo": "Resina ou filamento? Quando cada tecnologia vale a pena",
+      "tema": "Tecnologia",
+      "resumo": "Filamento ganha em custo, tamanho e peça funcional. Resina ganha em detalhe, superfície lisa e precisão. Veja como escolher pela peça, e não pelo modismo, incluindo o custo escondido do pós-processamento.",
+      "palavras_chave": [
+        "resina",
+        "filamento",
+        "fdm",
+        "sla",
+        "msla",
+        "miniatura",
+        "detalhe",
+        "custo",
+        "pós-processamento",
+        "segurança"
+      ],
+      "data_postagem": "2026-12-29",
+      "arte": "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/capa.svg",
+      "pagina": "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/",
+      "repostagens": [],
+      "imagens": [
+        "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/capa.svg",
+        "artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Formlabs oficial: quando escolher SLA ou FDM",
+          "url": "https://formlabs.com/global/blog/when-to-choose-sla-vs-fdm/"
+        },
+        {
+          "titulo": "Formlabs oficial: segurança na impressão em resina, perguntas frequentes",
+          "url": "https://formlabs.com/blog/resin-safety-resin-terms-faq/"
+        },
+        {
+          "titulo": "Formlabs oficial: segurança com produtos SLA",
+          "url": "https://formlabs.com/global/support/Safety-Formlabs-SLA-printers/"
+        }
+      ]
     }
   ]
 }
