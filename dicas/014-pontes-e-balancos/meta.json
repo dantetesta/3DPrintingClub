@@ -1,0 +1,43 @@
+{
+  "numero": 14,
+  "tipo": "dica",
+  "slug": "pontes-e-balancos",
+  "titulo": "Pontes e balanços: imprima no ar sem cair",
+  "tema": "Processo",
+  "resumo": "Ponte atravessa o vão no ar e balanço avança camada a camada para fora. Com resfriamento, velocidade e orientação certos, os dois saem limpos, muitas vezes sem suporte.",
+  "palavras_chave": [
+    "ponte",
+    "bridging",
+    "balanço",
+    "overhang",
+    "sem suporte",
+    "resfriamento",
+    "ventoinha",
+    "ponte caindo",
+    "superfície inferior"
+  ],
+  "data_postagem": "2026-12-29",
+  "arte": "dicas/014-pontes-e-balancos/arte.svg",
+  "pagina": "dicas/014-pontes-e-balancos/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/014-pontes-e-balancos/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-014-pontes-e-balancos.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/014-pontes-e-balancos/arte.svg",
+    "dicas/014-pontes-e-balancos/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Pontes ruins e como corrigir, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/poor-bridging_1802?product=core-one"
+    },
+    {
+      "titulo": "Como imprimir balanços, Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/filament-acc/filament/print-quality/overhang"
+    },
+    {
+      "titulo": "Como melhorar a qualidade de pontes no Bambu Studio, Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/software/bambu-studio/parameter/bridge"
+    }
+  ]
+}
