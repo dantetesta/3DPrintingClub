@@ -520,6 +520,45 @@
       ]
     },
     {
+      "numero": 15,
+      "tipo": "dica",
+      "slug": "tolerancias-e-folgas",
+      "titulo": "Tolerâncias e folgas: encaixe que funciona de primeira",
+      "tema": "Qualidade",
+      "resumo": "Peça desenhada no tamanho exato quase nunca encaixa no tamanho exato. Folga planejada, teste pequeno e compensação certa transformam lixa e força bruta em encaixe limpo.",
+      "palavras_chave": [
+        "tolerância",
+        "folga",
+        "encaixe",
+        "furo pequeno",
+        "compensação XY",
+        "paquímetro",
+        "precisão dimensional",
+        "pino",
+        "tampa"
+      ],
+      "data_postagem": "2026-12-29",
+      "arte": "dicas/015-tolerancias-e-folgas/arte.svg",
+      "pagina": "dicas/015-tolerancias-e-folgas/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/015-tolerancias-e-folgas/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-015-tolerancias-e-folgas.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/015-tolerancias-e-folgas/arte.svg",
+        "dicas/015-tolerancias-e-folgas/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Compensação XY de furos e contorno, Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/software/bambu-studio/xy-hole-contour-compensation"
+        },
+        {
+          "titulo": "Ajustes por modelo e compensação XY, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/per-model-settings_1674"
+        }
+      ]
+    },
+    {
       "numero": null,
       "tipo": "artigo",
       "slug": "2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica",
