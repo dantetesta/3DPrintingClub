@@ -1,0 +1,41 @@
+{
+  "numero": 16,
+  "tipo": "dica",
+  "slug": "costura-z",
+  "titulo": "Costura Z: esconda a linha da parede",
+  "tema": "Qualidade",
+  "resumo": "Toda camada começa e termina em algum ponto, e esse ponto deixa uma marca. Você não elimina a costura, mas escolhe onde ela fica: no canto, atrás da peça ou pintada à mão.",
+  "palavras_chave": [
+    "costura",
+    "costura z",
+    "z seam",
+    "seam",
+    "linha na parede",
+    "bolinha na peça",
+    "alinhada",
+    "atrás",
+    "aleatória",
+    "pintar costura",
+    "scarf seam"
+  ],
+  "data_postagem": "2026-12-29",
+  "arte": "dicas/016-costura-z/arte.svg",
+  "pagina": "dicas/016-costura-z/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/dicas/016-costura-z/",
+  "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-016-costura-z.jpg",
+  "repostagens": [],
+  "imagens": [
+    "dicas/016-costura-z/arte.svg",
+    "dicas/016-costura-z/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Posição da costura, Prusa (oficial)",
+      "url": "https://help.prusa3d.com/article/seam-position_151069"
+    },
+    {
+      "titulo": "Ajustes de costura no Bambu Studio, Bambu Lab (oficial)",
+      "url": "https://wiki.bambulab.com/en/software/bambu-studio/Seam"
+    }
+  ]
+}

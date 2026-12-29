@@ -19,6 +19,7 @@
 | 13 | dica | Fluxo certo: calibre e acerte a parede da peça | Qualidade | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/dicas/013-calibracao-de-fluxo/ |
 | 14 | dica | Pontes e balanços: imprima no ar sem cair | Processo | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/dicas/014-pontes-e-balancos/ |
 | 15 | dica | Tolerâncias e folgas: encaixe que funciona de primeira | Qualidade | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/dicas/015-tolerancias-e-folgas/ |
+| 16 | dica | Costura Z: esconda a linha da parede | Qualidade | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/dicas/016-costura-z/ |
 | - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
 
 | - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
