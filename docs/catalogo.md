@@ -15,6 +15,8 @@
 | 9 | dica | Manutenção preventiva Impressora confiável todo dia | Manutenção | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/009-manutencao-preventiva/ |
 | 10 | dica | Precificação e venda Do hobby ao faturamento | Negócios | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/dicas/010-precificacao-e-venda/ |
 | 11 | dica | Empenamento (warp) Cantos levantando da mesa | Processo | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/dicas/011-empenamento-warp/ |
+| 12 | dica | Bico entupido? Desentupa sem trocar peça à toa | Manutenção | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/dicas/012-bico-entupido/ |
+| 13 | dica | Fluxo certo: calibre e acerte a parede da peça | Qualidade | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/dicas/013-calibracao-de-fluxo/ |
 | - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
 
 | - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
@@ -31,6 +33,8 @@
 | - | artigo | Secar filamento sem estragar o carretel: temperatura e tempo por material | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-secar-filamento-sem-estragar-carretel/ |
 
 | - | artigo | Filamento seco todo dia: armazenamento, caixa seca e rotina que melhora a impressão | Filamentos | 2026-12-28 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-28-filamento-seco-armazenamento-caixa-seca-rotina/ |
+
+| - | artigo | Claude 3D Builds: descreva, teste e imprima o objeto | Modelagem | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-29-claude-3d-builds/ |
 
 ## Regra de repostagem
 
