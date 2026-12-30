@@ -600,6 +600,46 @@
       ]
     },
     {
+      "numero": 17,
+      "tipo": "dica",
+      "slug": "alisamento-do-topo-ironing",
+      "titulo": "Alisamento do topo: superfície lisa sem lixa",
+      "tema": "Qualidade",
+      "resumo": "O ironing passa o bico quente de novo sobre o topo plano, com pouquíssimo fluxo, e apaga as linhas da última camada. Placa, tampa e logo saem lisos direto da impressora.",
+      "palavras_chave": [
+        "ironing",
+        "alisamento",
+        "topo liso",
+        "camada superior",
+        "superfície lisa",
+        "placa",
+        "tampa",
+        "logo",
+        "acabamento",
+        "top surface"
+      ],
+      "data_postagem": "2026-12-30",
+      "arte": "dicas/017-alisamento-do-topo-ironing/arte.svg",
+      "pagina": "dicas/017-alisamento-do-topo-ironing/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/dicas/017-alisamento-do-topo-ironing/",
+      "arte_local": "/home/hatch/workspace/3d-printing-club/artes/dica-017-alisamento-do-topo-ironing.jpg",
+      "repostagens": [],
+      "imagens": [
+        "dicas/017-alisamento-do-topo-ironing/arte.svg",
+        "dicas/017-alisamento-do-topo-ironing/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Ironing, Prusa (oficial)",
+          "url": "https://help.prusa3d.com/article/ironing_177488"
+        },
+        {
+          "titulo": "Ironing no Bambu Studio, Bambu Lab (oficial)",
+          "url": "https://wiki.bambulab.com/en/software/bambu-studio/parameter/ironing"
+        }
+      ]
+    },
+    {
       "numero": null,
       "tipo": "artigo",
       "slug": "2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica",

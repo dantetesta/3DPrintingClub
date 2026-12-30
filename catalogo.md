@@ -20,6 +20,7 @@
 | 14 | dica | Pontes e balanços: imprima no ar sem cair | Processo | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/dicas/014-pontes-e-balancos/ |
 | 15 | dica | Tolerâncias e folgas: encaixe que funciona de primeira | Qualidade | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/dicas/015-tolerancias-e-folgas/ |
 | 16 | dica | Costura Z: esconda a linha da parede | Qualidade | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/dicas/016-costura-z/ |
+| 17 | dica | Alisamento do topo: superfície lisa sem lixa | Qualidade | 2026-12-30 | https://dantetesta.github.io/3DPrintingClub/dicas/017-alisamento-do-topo-ironing/ |
 | - | artigo | Impressão 3D: do hobby à pequena fábrica | Universo 3D | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-27-impressao-3d-do-hobby-a-pequena-fabrica/ |
 
 | - | ferramenta | Glossário da impressão 3D | Ferramentas | 2026-12-27 | https://dantetesta.github.io/3DPrintingClub/glossario/ |
