@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoreXY ou mesa móvel? A arquitetura muda velocidade, espaço e material · 3D Printing Club</title><meta name="description" content="Na mesa móvel, a peça viaja para frente e para trás. No CoreXY, quem viaja é só o cabeçote. Essa diferença muda aceleração, peça alta, espaço na bancada, câmara fechada e manutenção. Veja qual arquitetura combina com o seu uso.">
+<link rel="stylesheet" href="../../assets/css/style.css"><link rel="icon" href="../../assets/logo-simbolo.svg"></head><body>
+<div class="layout"><aside class="sidebar">
+<a class="logo" href="../../"><img class="logo-img" src="../../assets/logo-horizontal.svg" alt="3D Printing Club"><small>Do primeiro filamento ao primeiro faturamento.</small></a>
+<nav class="nav"><a href="../../">Início</a><a href="../../#dicas">Dicas</a><a href="../../#artigos" class="ativo">Artigos</a><a href="../../calculadora/">Calculadora</a><a href="../../#catalogo">Catálogo</a></nav>
+<div class="side-note">Dicas e artigos de impressão 3D, organizados para consultar quando quiser.</div>
+</aside><main><div class="conteudo"><article><a class="voltar" href="../../index.html">Voltar para todas as dicas</a>
+<img class="arte" src="capa.svg" alt="CoreXY ou mesa móvel? A arquitetura muda velocidade, espaço e material"><h1>CoreXY ou mesa móvel? A arquitetura muda velocidade, espaço e material</h1><p class="lead">Dois formatos dominam as impressoras de filamento de mesa: a mesa móvel, também chamada de bed slinger, e a CoreXY. A diferença parece detalhe de engenharia, mas ela aparece no seu bolso, na sua bancada e no material que você consegue imprimir sem dor de cabeça.</p>
+<h2>Quem se move em cada uma</h2>
+<p>Na mesa móvel, o cabeçote anda para os lados no eixo X, a mesa anda para frente e para trás no eixo Y carregando a peça junto, e o pórtico sobe no eixo Z. É o desenho clássico das impressoras abertas e baratas. No CoreXY, a mesa só sobe e desce devagar no eixo Z. Quem faz X e Y é o cabeçote, puxado por duas correias longas e dois motores presos ao quadro. Nenhum motor é dono de um eixo só: girando juntos, os dois movem o cabeçote em X; girando em sentidos opostos, movem em Y. É assim que a documentação oficial do Marlin descreve a cinemática CoreXY.</p>
+<img src="diagrama.svg" alt="Diagrama de escolha: mesa móvel para PLA e PETG com orçamento curto; CoreXY fechada para ABS, ASA, peça alta e velocidade">
+<h2>Velocidade de verdade é aceleração</h2>
+<p>O número grande da caixa, a velocidade máxima, engana. O que encurta a impressão é a aceleração: quanta rapidez a máquina ganha e perde nas curvas sem vibrar. Na mesa móvel, cada mudança de direção no eixo Y precisa frear e acelerar a mesa, a placa e a peça em cima dela. Quanto mais pesada a peça fica, mais massa viajando. No CoreXY, a massa que acelera em X e Y é basicamente o cabeçote, bem mais leve, e a peça fica parada. Por isso um quadro CoreXY leve e rígido costuma aceitar aceleração bem maior que uma mesa móvel, como observa o Marlin. Na prática, isso aparece em menos ondulação depois de cantos, o famoso ringing, e em peças altas e finas que não balançam a cada ida e volta da mesa.</p>
+<p>Isso não quer dizer que mesa móvel seja lenta por natureza. Com compensação de vibração bem ajustada, as máquinas atuais de mesa móvel imprimem rápido e bem em PLA e PETG. E CoreXY mal construída, com quadro mole e correia frouxa, imprime pior que uma mesa móvel bem ajustada. Arquitetura abre a porta, construção decide.</p>
+<h2>Espaço na bancada e câmara fechada</h2>
+<ul>
+<li><strong>Mesa móvel:</strong> a mesa precisa de curso livre para frente e para trás, então o espaço ocupado na bancada é bem maior que a área de impressão. Fechar a máquina pede uma caixa grande ao redor de todo esse curso.</li>
+<li><strong>CoreXY:</strong> o formato já nasce caixa. Fechar as laterais e a porta é natural, e a câmara fechada segura o calor ao redor da peça.</li>
+</ul>
+<p>Câmara estável é o que separa imprimir ABS e ASA de vez em quando, torcendo para não empenar, de imprimir esses materiais toda semana com repetibilidade. Se o seu plano inclui peça para rua, calor ou esforço, com ABS, ASA ou nylon, a CoreXY fechada facilita muito a vida. Se o seu mundo é PLA e PETG em peça decorativa, organizador e protótipo, a câmara faz pouca falta e pode até atrapalhar, porque PLA gosta de ar fresco.</p>
+<h2>Preço, manutenção e acesso</h2>
+<p>Mesa móvel costuma ser a entrada mais barata e a mais simples de manter: uma correia por eixo, tudo aberto e alcançável, peça de reposição fácil de achar. CoreXY tem caminho de correia longo, com várias polias, e as duas correias precisam de tensão equilibrada, senão o quadro entorta de leve e a peça sai fora de esquadro. Em compensação, o formato caixa ocupa menos profundidade na prateleira e costuma fazer menos barulho quando fechado.</p>
+<h2>Roteiro de escolha em 30 segundos</h2>
+<ul>
+<li>Primeira impressora, PLA e PETG, orçamento curto e vontade de aprender mexendo: mesa móvel.</li>
+<li>Peça alta e fina com frequência, vaso, caixa alta, torre: CoreXY, a peça parada agradece.</li>
+<li>ABS, ASA ou nylon como rotina de trabalho ou de venda: CoreXY fechada.</li>
+<li>Bancada rasa, sem espaço para a mesa viajar: CoreXY.</li>
+<li>Já tem mesa móvel imprimindo bem o que você vende: troque só quando um pedido concreto pedir câmara, velocidade ou altura. Máquina nova sem pedido é capital parado.</li>
+</ul>
+<p>Resumo honesto: mesa móvel é a escola barata e aberta. CoreXY é a caixa rápida e estável. Quem escolhe pelo material e pela peça que imprime toda semana acerta nas duas.</p>
+<div class="check"><strong>Resumo para guardar</strong><ul><li>Mesa móvel: a peça viaja no eixo Y, simples, aberta e barata</li><li>CoreXY: só o cabeçote viaja em X e Y, peça parada e aceleração maior</li><li>Câmara fechada natural no CoreXY ajuda ABS, ASA e nylon</li><li>Arquitetura não salva máquina mal construída, compare o conjunto</li></ul></div>
+<h2>Referências</h2>
+<ul>
+<li><a href="https://marlinfw.org/docs/printers/corexy.html">Marlin Firmware oficial: impressoras CoreXY, como se movem</a></li>
+<li><a href="https://marlinfw.org/docs/settings/kinematics.html">Marlin Firmware oficial: cinemática CoreXY e limites de movimento</a></li>
+<li><a href="https://speakcad.com/blog/bed-slinger-vs-corexy">Comparativo mesa móvel e CoreXY: o que se move e por que importa na compra</a></li>
+</ul>
+<p class="kw">Palavras-chave: corexy, mesa móvel, bed slinger, arquitetura, aceleração, câmara fechada, abs, asa, peça alta, qual impressora</p></article></div></main></div>
+<footer>3D Printing Club · Comunidade de impressão 3D do Dante Testa</footer></body></html>

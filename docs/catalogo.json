@@ -2,7 +2,7 @@
   "projeto": "3D Printing Club",
   "site": "https://dantetesta.github.io/3DPrintingClub",
   "repositorio": "https://github.com/dantetesta/3DPrintingClub",
-  "atualizado_em": "2026-12-29",
+  "atualizado_em": "2026-12-30",
   "itens": [
     {
       "numero": 1,
@@ -1076,6 +1076,49 @@
         {
           "titulo": "Formlabs oficial: segurança com produtos SLA",
           "url": "https://formlabs.com/global/support/Safety-Formlabs-SLA-printers/"
+        }
+      ]
+    },
+    {
+      "numero": null,
+      "tipo": "artigo",
+      "slug": "2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora",
+      "titulo": "CoreXY ou mesa móvel? A arquitetura muda velocidade, espaço e material",
+      "tema": "Tecnologia",
+      "resumo": "Na mesa móvel, a peça viaja para frente e para trás. No CoreXY, quem viaja é só o cabeçote. Essa diferença muda aceleração, peça alta, espaço na bancada, câmara fechada e manutenção. Veja qual arquitetura combina com o seu uso.",
+      "palavras_chave": [
+        "corexy",
+        "mesa móvel",
+        "bed slinger",
+        "arquitetura",
+        "aceleração",
+        "câmara fechada",
+        "abs",
+        "asa",
+        "peça alta",
+        "qual impressora"
+      ],
+      "data_postagem": "2026-12-30",
+      "arte": "artigos/2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora/capa.svg",
+      "pagina": "artigos/2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora/",
+      "repostagens": [],
+      "imagens": [
+        "artigos/2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora/capa.svg",
+        "artigos/2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Marlin Firmware oficial: impressoras CoreXY, como se movem",
+          "url": "https://marlinfw.org/docs/printers/corexy.html"
+        },
+        {
+          "titulo": "Marlin Firmware oficial: cinemática CoreXY e limites de movimento",
+          "url": "https://marlinfw.org/docs/settings/kinematics.html"
+        },
+        {
+          "titulo": "Comparativo mesa móvel e CoreXY: o que se move e por que importa na compra",
+          "url": "https://speakcad.com/blog/bed-slinger-vs-corexy"
         }
       ]
     }

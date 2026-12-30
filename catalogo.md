@@ -41,6 +41,8 @@
 
 | - | artigo | Resina ou filamento? Quando cada tecnologia vale a pena | Tecnologia | 2026-12-29 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-29-resina-ou-filamento-quando-cada-tecnologia-vale/ |
 
+| - | artigo | CoreXY ou mesa móvel? A arquitetura muda velocidade, espaço e material | Tecnologia | 2026-12-30 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-30-corexy-ou-mesa-movel-arquitetura-da-impressora/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.
