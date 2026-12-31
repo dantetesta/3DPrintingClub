@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impressão 3D multicolorida: troca manual, AMS ou MMU, qual vale a pena? · 3D Printing Club</title><meta name="description" content="Cor na peça não precisa de máquina nova: troca manual por camada resolve placa, logo e chaveiro de graça. Sistema automático tipo AMS ou MMU só se paga quando a cor divide a mesma camada. Veja o custo escondido da purga e como cortar o desperdício.">
+<link rel="stylesheet" href="../../assets/css/style.css"><link rel="icon" href="../../assets/logo-simbolo.svg"></head><body>
+<div class="layout"><aside class="sidebar">
+<a class="logo" href="../../"><img class="logo-img" src="../../assets/logo-horizontal.svg" alt="3D Printing Club"><small>Do primeiro filamento ao primeiro faturamento.</small></a>
+<nav class="nav"><a href="../../">Início</a><a href="../../#dicas">Dicas</a><a href="../../#artigos" class="ativo">Artigos</a><a href="../../calculadora/">Calculadora</a><a href="../../#catalogo">Catálogo</a></nav>
+<div class="side-note">Dicas e artigos de impressão 3D, organizados para consultar quando quiser.</div>
+</aside><main><div class="conteudo"><article><a class="voltar" href="../../index.html">Voltar para todas as dicas</a>
+<img class="arte" src="capa.svg" alt="Impressão 3D multicolorida: troca manual, AMS ou MMU, qual vale a pena?"><h1>Impressão 3D multicolorida: troca manual, AMS ou MMU, qual vale a pena?</h1><p class="lead">Peça colorida vende mais e chama mais atenção, e hoje existem três caminhos para chegar nela: trocar o filamento na mão em uma camada escolhida, usar um alimentador automático tipo AMS ou MMU, ou imprimir cada cor separada e montar. A escolha certa depende de uma pergunta só: onde a cor muda na sua peça?</p>
+<img src="diagrama.svg" alt="Diagrama de escolha: cor que muda por altura pede troca manual de custo zero; cor misturada na mesma camada pede AMS, MMU ou peças montadas">
+<h2>Caminho 1: troca manual por camada, de graça</h2>
+<p>Se a peça é uma base de uma cor com texto, logo ou desenho em relevo por cima, a cor muda por altura. Nesse caso qualquer impressora faz multicolorido sem acessório nenhum. No fatiador você agenda uma troca de filamento na camada em que o relevo começa. A impressora pausa, você tira um carretel, coloca o outro, purga até a cor nova sair limpa e retoma. No PrusaSlicer isso é o comando M600, agendado na régua de camadas da pré-visualização, como explica a base de conhecimento oficial da Prusa. Bambu Studio, OrcaSlicer e Cura têm recurso equivalente de pausa ou troca por camada.</p>
+<ul>
+<li><strong>Onde brilha:</strong> placa de porta, chaveiro com nome, troféu, letreiro, capa com logo, base com borda de outra cor.</li>
+<li><strong>Custo:</strong> zero de equipamento e quase zero de desperdício, só a purga curta da troca.</li>
+<li><strong>Preço escondido:</strong> você precisa estar perto na hora da pausa. Uma troca é tranquila, dez trocas viram plantão.</li>
+<li><strong>Regra de ouro:</strong> troque cor mantendo o mesmo material, PLA com PLA e PETG com PETG. Materiais diferentes grudam mal entre si e a peça pode soltar na emenda, alerta a Prusa.</li>
+</ul>
+<h2>Caminho 2: AMS, MMU e companhia</h2>
+<p>Quando as cores dividem a mesma camada do começo ao fim da peça, como em um boneco pintado no fatiador ou um logo detalhado deitado, troca manual não resolve. Aí entra o alimentador automático: o AMS da Bambu Lab, o MMU3 da Prusa e sistemas parecidos de outras marcas. Vários carretéis ficam carregados e a máquina troca sozinha, centenas de vezes se precisar. O MMU3, por exemplo, trabalha com até cinco filamentos em um único bico, com troca média de 35 a 45 segundos segundo a própria Prusa.</p>
+<p>O detalhe que o anúncio não mostra: continua sendo um bico só. A cada troca, o plástico da cor anterior que ficou derretido dentro do bico precisa sair antes de a cor nova entrar na peça. Esse material expulso é a purga, e depois dela a máquina ainda imprime um pedaço em uma torre de sacrifício, a prime tower, para o fluxo voltar ao normal. A wiki oficial da Bambu Lab detalha esse ciclo de purga, limpeza do bico e torre.</p>
+<h2>A conta da purga, com número oficial</h2>
+<p>O desperdício não depende do tamanho da peça. Depende do número de trocas de cor. O exemplo da própria Bambu Lab assusta: um cubo de quatro cores com 11 gramas, fatiado em camada de 0,20 mm, fez 153 trocas e jogou fora 83 gramas de filamento. A peça pesou menos que o lixo dela. Com camada de 0,28 mm, o mesmo cubo caiu para 111 trocas e 61 gramas de desperdício.</p>
+<p>Também importa o par de cores. Sair de uma cor escura para uma clara pede purga maior, porque qualquer resto escuro mancha a camada clara. A Prusa ilustra com volumes de exemplo: preto para branco pede 150 mm³ de purga, enquanto branco para preto pede só 50 mm³. Quem precifica peça colorida só pelo peso final está pagando a purga do bolso.</p>
+<h2>Como cortar o desperdício sem trocar de máquina</h2>
+<ul>
+<li><strong>Imprima várias cópias juntas:</strong> no exemplo da Bambu Lab, nove cubos idênticos na mesma mesa desperdiçam as mesmas 83 gramas de um cubo só, porque as trocas por camada são as mesmas. Para quem vende chaveiro e lembrancinha, mesa cheia é o maior desconto que existe.</li>
+<li><strong>Camada mais grossa quando o acabamento permite:</strong> menos camadas, menos trocas, como mostram os 83 g virando 61 g no exemplo acima.</li>
+<li><strong>Deite a peça quando fizer sentido:</strong> girar a peça pode concentrar as trocas em poucas camadas. Em um exemplo da wiki, deitar uma peça alta cortou quase 80% das trocas. Mas o contrário também acontece: peça que já muda de cor por altura fica péssima deitada. Fatia dos dois jeitos e compare o total antes de imprimir.</li>
+<li><strong>Purgue dentro da própria peça:</strong> fatiadores modernos deixam jogar a purga no preenchimento interno, no suporte ou em um objeto extra cuja cor não importa, como um organizador que você pintaria depois. No exemplo da Bambu Lab, um cubo que purgaria cerca de 70 gramas caiu para menos de 1 grama de desperdício usando objetos de purga ao redor.</li>
+<li><strong>Reduza o volume de purga com teste:</strong> o padrão do fatiador é conservador. A Bambu Lab sugere testar multiplicador de 0,8 ou 0,9 no volume de purga, sempre com impressão de teste antes, porque purga curta demais deixa a cor anterior vazando nas camadas.</li>
+<li><strong>Conte a torre na conta:</strong> a prime tower sobe até a última camada com troca de cor. Se a cor só aparece no topo, você paga torre a peça inteira. Virar a peça de cabeça para baixo, quando a geometria permite, encurta a torre.</li>
+</ul>
+<h2>Caminho 3: imprimir separado e montar</h2>
+<p>O caminho esquecido é desenhar a peça já em partes, uma por cor, imprimir cada parte sozinha e encaixar ou colar. Desperdício de purga zero, fronteira de cor perfeita e cada parte pode usar a orientação ideal. Para logo, letreiro e peça de vitrine, montar costuma sair mais barato e mais bonito que qualquer sistema automático. O custo é o seu tempo de montagem e um desenho pensado para encaixe, com a folga certa.</p>
+<h2>Roteiro de escolha em 30 segundos</h2>
+<ul>
+<li>Cor muda por altura, uma ou duas trocas: troca manual. Não compre nada.</li>
+<li>Cor misturada na mesma camada, de vez em quando: monte em partes ou aceite a purga imprimindo várias cópias juntas.</li>
+<li>Cor misturada toda semana, boneco, logo detalhado ou suporte de material diferente: alimentador automático se paga, desde que o preço de venda inclua purga, torre e tempo de troca.</li>
+<li>Antes de fechar orçamento de peça colorida, fatie e leia três números: peso da peça, peso de purga mais torre e número de trocas. É esse trio que decide o lucro.</li>
+</ul>
+<p>Resumo honesto: multicolorido não é um recurso da impressora, é uma decisão de desenho. Quem desenha a cor por altura imprime colorido de graça. Quem precisa de cor misturada compra automação e paga a purga, de preferência dividida por uma mesa cheia de cópias.</p>
+<div class="check"><strong>Resumo para guardar</strong><ul><li>Cor por altura: troca manual por camada, custo zero</li><li>Cor na mesma camada: AMS ou MMU, com purga a cada troca</li><li>Desperdício segue o número de trocas, não o peso da peça</li><li>Mesa cheia de cópias idênticas divide a mesma purga</li><li>Peça em partes montadas: purga zero e cor perfeita</li></ul></div>
+<h2>Referências</h2>
+<ul>
+<li><a href="https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change">Bambu Lab Wiki oficial: reduzir o desperdício na troca de filamento</a></li>
+<li><a href="https://help.prusa3d.com/article/color-change_1687">Prusa Knowledge Base oficial: troca de cor por camada no PrusaSlicer (M600)</a></li>
+<li><a href="https://www.prusa3d.com/product/original-prusa-mmu3-assembled-unit/">Prusa oficial: MMU3, até cinco filamentos em um único bico</a></li>
+<li><a href="https://help.prusa3d.com/article/purging-volumes-mmu_125097">Prusa Knowledge Base oficial: volumes de purga no MMU</a></li>
+</ul>
+<p class="kw">Palavras-chave: multicolorido, multicolor, ams, mmu, mmu3, troca de filamento, m600, purga, prime tower, torre de purga, desperdício, chaveiro, logo</p></article></div></main></div>
+<footer>3D Printing Club · Comunidade de impressão 3D do Dante Testa</footer></body></html>

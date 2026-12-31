@@ -2,7 +2,7 @@
   "projeto": "3D Printing Club",
   "site": "https://dantetesta.github.io/3DPrintingClub",
   "repositorio": "https://github.com/dantetesta/3DPrintingClub",
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "itens": [
     {
       "numero": 1,
@@ -1159,6 +1159,56 @@
         {
           "titulo": "Comparativo mesa móvel e CoreXY: o que se move e por que importa na compra",
           "url": "https://speakcad.com/blog/bed-slinger-vs-corexy"
+        }
+      ]
+    },
+    {
+      "numero": null,
+      "tipo": "artigo",
+      "slug": "2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu",
+      "titulo": "Impressão 3D multicolorida: troca manual, AMS ou MMU, qual vale a pena?",
+      "tema": "Tecnologia",
+      "resumo": "Cor na peça não precisa de máquina nova: troca manual por camada resolve placa, logo e chaveiro de graça. Sistema automático tipo AMS ou MMU só se paga quando a cor divide a mesma camada. Veja o custo escondido da purga e como cortar o desperdício.",
+      "palavras_chave": [
+        "multicolorido",
+        "multicolor",
+        "ams",
+        "mmu",
+        "mmu3",
+        "troca de filamento",
+        "m600",
+        "purga",
+        "prime tower",
+        "torre de purga",
+        "desperdício",
+        "chaveiro",
+        "logo"
+      ],
+      "data_postagem": "2026-12-31",
+      "arte": "artigos/2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu/capa.svg",
+      "pagina": "artigos/2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu/index.html",
+      "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu/",
+      "repostagens": [],
+      "imagens": [
+        "artigos/2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu/capa.svg",
+        "artigos/2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu/diagrama.svg"
+      ],
+      "referencias": [
+        {
+          "titulo": "Bambu Lab Wiki oficial: reduzir o desperdício na troca de filamento",
+          "url": "https://wiki.bambulab.com/en/software/bambu-studio/reduce-wasting-during-filament-change"
+        },
+        {
+          "titulo": "Prusa Knowledge Base oficial: troca de cor por camada no PrusaSlicer (M600)",
+          "url": "https://help.prusa3d.com/article/color-change_1687"
+        },
+        {
+          "titulo": "Prusa oficial: MMU3, até cinco filamentos em um único bico",
+          "url": "https://www.prusa3d.com/product/original-prusa-mmu3-assembled-unit/"
+        },
+        {
+          "titulo": "Prusa Knowledge Base oficial: volumes de purga no MMU",
+          "url": "https://help.prusa3d.com/article/purging-volumes-mmu_125097"
         }
       ]
     }
