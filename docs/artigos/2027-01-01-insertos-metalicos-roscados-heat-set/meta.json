@@ -1,0 +1,45 @@
+{
+  "numero": null,
+  "tipo": "artigo",
+  "slug": "2027-01-01-insertos-metalicos-roscados-heat-set",
+  "titulo": "Insertos metálicos roscados: parafuso que abre e fecha sem espanar a peça",
+  "tema": "Processo",
+  "resumo": "Parafuso direto no plástico funciona uma vez, na décima abertura a rosca espana. O inserto metálico heat set derrete dentro da peça e entrega rosca de latão que dura. Veja furo certo, temperatura do ferro e o erro que faz o inserto girar junto.",
+  "palavras_chave": [
+    "inserto",
+    "heat set",
+    "rosca",
+    "parafuso",
+    "m3",
+    "m4",
+    "m5",
+    "latão",
+    "porca embutida",
+    "montagem",
+    "caixa",
+    "tampa"
+  ],
+  "data_postagem": "2027-01-01",
+  "arte": "artigos/2027-01-01-insertos-metalicos-roscados-heat-set/capa.svg",
+  "pagina": "artigos/2027-01-01-insertos-metalicos-roscados-heat-set/index.html",
+  "url": "https://dantetesta.github.io/3DPrintingClub/artigos/2027-01-01-insertos-metalicos-roscados-heat-set/",
+  "repostagens": [],
+  "imagens": [
+    "artigos/2027-01-01-insertos-metalicos-roscados-heat-set/capa.svg",
+    "artigos/2027-01-01-insertos-metalicos-roscados-heat-set/diagrama.svg"
+  ],
+  "referencias": [
+    {
+      "titulo": "Prusa oficial: insertos roscados heat set, instalação e temperatura",
+      "url": "https://www.prusa3d.com/product/threaded-inserts/"
+    },
+    {
+      "titulo": "CNC Kitchen: insertos roscados baratos contra caros, teste de arrancamento",
+      "url": "https://www.cnckitchen.com/blog/threaded-inserts-for-3d-prints-cheap-vs-expensive"
+    },
+    {
+      "titulo": "CNC Kitchen: helicoil, inserto e porca embutida comparados",
+      "url": "https://www.cnckitchen.com/blog/helicoils-threaded-insets-and-embedded-nuts-in-3d-prints-strength-amp-strength-assessment"
+    }
+  ]
+}

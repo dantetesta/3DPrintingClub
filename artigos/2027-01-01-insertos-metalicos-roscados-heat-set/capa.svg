@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#fff7ed"/><rect width="1200" height="14" fill="#f97316"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="70" y="120" font-size="34" font-weight="bold" fill="#f97316">3D PRINTING CLUB · ARTIGO DO DIA</text>
+<text x="70" y="215" font-size="72" font-weight="bold" fill="#111827">Inserto metálico</text>
+<text x="70" y="300" font-size="72" font-weight="bold" fill="#111827">roscado:</text>
+<text x="70" y="385" font-size="72" font-weight="bold" fill="#111827">heat set</text>
+<text x="70" y="470" font-size="34" fill="#374151">Abra e feche a tampa</text>
+<text x="70" y="518" font-size="34" fill="#374151">sem espanar a rosca</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="760" y="120" width="380" height="170" rx="18" fill="#111827"/>
+<text x="950" y="195" font-size="34" font-weight="bold" fill="#ffffff">M3 · furo de 4,0 mm</text>
+<text x="950" y="245" font-size="26" fill="#fdba74">ferro 10 a 20 °C acima da impressão</text>
+<rect x="760" y="330" width="380" height="170" rx="18" fill="#ffffff" stroke="#f97316" stroke-width="4"/>
+<text x="950" y="405" font-size="34" font-weight="bold" fill="#111827">Rosca de latão</text>
+<text x="950" y="455" font-size="26" fill="#374151">que não cansa de abrir</text>
+</g></svg>

@@ -47,6 +47,8 @@
 
 | - | artigo | Impressão 3D multicolorida: troca manual, AMS ou MMU, qual vale a pena? | Tecnologia | 2026-12-31 | https://dantetesta.github.io/3DPrintingClub/artigos/2026-12-31-impressao-3d-multicolorida-troca-manual-ams-ou-mmu/ |
 
+| - | artigo | Insertos metálicos roscados: parafuso que abre e fecha sem espanar a peça | Processo | 2027-01-01 | https://dantetesta.github.io/3DPrintingClub/artigos/2027-01-01-insertos-metalicos-roscados-heat-set/ |
+
 ## Regra de repostagem
 
 Se um membro pedir no grupo um tema já ensinado, consulte este catálogo pelas palavras-chave e reposte a arte correspondente. Limite: no máximo 3 repostagens por dia, somando manhã, tarde e noite. Registre cada repostagem no campo repostagens do meta.json da dica.

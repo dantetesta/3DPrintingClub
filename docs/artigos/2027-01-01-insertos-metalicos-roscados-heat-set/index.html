@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Insertos metálicos roscados: parafuso que abre e fecha sem espanar a peça · 3D Printing Club</title><meta name="description" content="Parafuso direto no plástico funciona uma vez, na décima abertura a rosca espana. O inserto metálico heat set derrete dentro da peça e entrega rosca de latão que dura. Veja furo certo, temperatura do ferro e o erro que faz o inserto girar junto.">
+<link rel="stylesheet" href="../../assets/css/style.css"><link rel="icon" href="../../assets/logo-simbolo.svg"></head><body>
+<div class="layout"><aside class="sidebar">
+<a class="logo" href="../../"><img class="logo-img" src="../../assets/logo-horizontal.svg" alt="3D Printing Club"><small>Do primeiro filamento ao primeiro faturamento.</small></a>
+<nav class="nav"><a href="../../">Início</a><a href="../../#dicas">Dicas</a><a href="../../#artigos" class="ativo">Artigos</a><a href="../../calculadora/">Calculadora</a><a href="../../#catalogo">Catálogo</a><a class="btn-whatsapp" href="https://chat.whatsapp.com/HL3JbDnPABi2tLLLoj1qyP?mode=gi_t" target="_blank" rel="noopener">Entre no Grupo de WhatsApp</a></nav>
+<div class="side-note">Dicas e artigos de impressão 3D, organizados para consultar quando quiser.</div>
+</aside><main><div class="conteudo"><article><a class="voltar" href="../../index.html">Voltar para todas as dicas</a>
+<img class="arte" src="capa.svg" alt="Insertos metálicos roscados: parafuso que abre e fecha sem espanar a peça"><h1>Insertos metálicos roscados: parafuso que abre e fecha sem espanar a peça</h1><p class="lead">Toda caixa impressa com tampa parafusada conta a mesma história: na primeira montagem fica firme, na quinta o parafuso gira solto e a rosca de plástico morreu. O inserto metálico roscado, o famoso heat set, resolve isso com uma buchinha de latão derretida dentro da peça. O parafuso passa a rosquear em metal, e a tampa abre e fecha por anos.</p>
+<img src="diagrama.svg" alt="Diagrama comparando parafuso direto no plástico, inserto heat set de latão e porca embutida">
+<h2>O que é o inserto e por que ele segura</h2>
+<p>O inserto é um cilindro de latão com rosca métrica por dentro, M3, M4, M5 e por aí vai, e dentes por fora. Você aquece o inserto com ferro de solda e empurra ele para dentro de um furo um pouco menor que o diâmetro externo dele. O plástico ao redor derrete, escorre para entre os dentes e endurece abraçando o latão. A Prusa, que vende os insertos da CNC Kitchen na loja oficial, descreve exatamente esse ciclo: plástico derretido reflui ao redor da superfície dentada e cria uma ligação firme, com boa resistência a arrancamento e a giro.</p>
+<p>Repare no detalhe: quem segura a carga continua sendo o plástico ao redor. O inserto não transforma PLA em aço. O que ele muda é o desgaste: a rosca que o parafuso usa toda vez é de latão, então abrir e fechar não come mais o material da peça.</p>
+<h2>Os números que importam: furo e temperatura</h2>
+<ul>
+<li><strong>Furo menor que o inserto:</strong> para o M3 padrão, de 5,7 mm de comprimento, o furo de referência é 4,0 mm. O CNC Kitchen usou 4,0 mm nos testes com inserto Ruthex e 4,1 mm em outro modelo. Furo largo demais e o inserto gira junto com o parafuso. Furo estreito demais e o plástico sobe pelas bordas, entorta a entrada ou racha a parede.</li>
+<li><strong>Furo impresso sai menor:</strong> furo modelado no CAD costuma imprimir menor que o desenho. O CNC Kitchen mediu erro de 0,1 mm na impressora dele e modelou 4,1 mm para ter 4,0 mm reais. Imprima uma plaquinha de teste com furos de 3,9 a 4,3 mm no seu material e descubra o seu número antes de furar a peça boa.</li>
+<li><strong>Temperatura do ferro:</strong> a regra da Prusa é ferro de 10 a 20 °C acima da temperatura de impressão do material. Na prática, algo perto de 225 °C para PLA, 245 °C para PETG e 265 °C para ABS, sempre conferindo com teste em retalho.</li>
+<li><strong>Profundidade com folga:</strong> deixe o furo um pouco mais fundo que o comprimento do inserto. O plástico deslocado precisa de para onde ir, senão ele sobe e forma uma rebarba que impede a tampa de encostar.</li>
+<li><strong>Parede ao redor:</strong> o inserto empurra o plástico para os lados. Torre fina ao redor do furo racha na instalação ou no primeiro aperto forte. Desenhe uma parede generosa e, se puder, mais perímetros ao redor do furo no fatiador.</li>
+</ul>
+<h2>Instalação sem entortar</h2>
+<p>Coloque o inserto na ponta do ferro, alinhe com o furo e desça devagar, deixando o calor fazer o trabalho, sem forçar. Perto do fim, tire o ferro e termine de assentar com uma superfície plana, segurando alguns segundos até o plástico firmar. Inserto que entra torto condena o parafuso a entrar torto para sempre, e tampa com quatro parafusos tortos nunca fecha rente. Ponta de ferro própria para inserto, com pino centralizador, ajuda muito, mas ponta cônica limpa já resolve para quem está começando.</p>
+<p>Erro clássico: ferro quente demais ou tempo demais no mesmo lugar. O plástico ferve, forma bolha e perde força justamente onde devia abraçar os dentes. Se saiu fumaça e cheiro de queimado, passou do ponto.</p>
+<h2>Quão forte é, com teste medido</h2>
+<p>O CNC Kitchen testou insertos M3 em PLA com preenchimento de 100%. No arrancamento, o inserto bom segurou em média 181 kg, outro modelo 157 kg, e o inserto baratinho feito para injeção plástica, não para derreter em peça impressa, parou em 39 kg. O parafuso direto no plástico segurou 142 kg na puxada, número respeitável, mas no teste de torque a história muda: a rosca direta no plástico espanou perto de 1 Nm, enquanto as juntas com inserto aguentaram até a cabeça do parafuso M3 falhar, entre 3 e 4 Nm.</p>
+<p>Tradução prática: para segurar peso uma vez só, parafuso direto já é forte. O inserto ganha no uso repetido e no aperto sem medo. E inserto barato de injeção, com dente só vertical, segura bem menos: compre o modelo feito para impressão 3D, com dentes cruzados.</p>
+<h2>Quando usar cada solução</h2>
+<ul>
+<li><strong>Parafuso direto no plástico:</strong> protótipo, peça que fecha uma vez, suporte que nunca mais abre. Custo zero e rapidez total.</li>
+<li><strong>Inserto heat set:</strong> caixa de eletrônica, tampa que abre para trocar bateria, produto que você vende e o cliente vai abrir, qualquer montagem que precisa durar. É o acabamento que separa peça de hobby de produto.</li>
+<li><strong>Porca embutida:</strong> quando há espaço para um bolso no desenho, a porca comum encaixada é forte e barata. O CNC Kitchen comparou os três caminhos e a porca se sai muito bem. O preço é desenhar o bolso e, às vezes, pausar a impressão para encaixar.</li>
+<li><strong>Resina não derrete:</strong> peça de resina não aceita heat set do mesmo jeito, porque resina curada não funde. Nesse caso o inserto vai colado, com furo folgado e cola, como testou o CNC Kitchen em peças de resina.</li>
+</ul>
+<h2>Para quem vende peça impressa</h2>
+<p>Inserto custa centavos e muda a percepção do produto: tampa que fecha com parafuso em rosca de metal parece equipamento, tampa com parafuso espanando parece brinquedo quebrado. Se a sua peça tem tampa, suporte removível ou parte de reposição, padronize um tamanho só, M3 resolve a maioria dos casos, compre em pacote e inclua o inserto e o parafuso no custo da calculadora. Cliente que abre e fecha sem quebrar volta para comprar de novo.</p>
+<div class="check"><strong>Resumo para guardar</strong><ul><li>Inserto de latão derretido no furo entrega rosca de metal na peça</li><li>M3 padrão pede furo perto de 4,0 mm, teste a plaquinha antes</li><li>Ferro de 10 a 20 °C acima da temperatura de impressão</li><li>Furo com folga de profundidade e parede generosa ao redor</li><li>Direto no plástico espana no uso repetido, inserto não</li></ul></div>
+<h2>Referências</h2>
+<ul>
+<li><a href="https://www.prusa3d.com/product/threaded-inserts/">Prusa oficial: insertos roscados heat set, instalação e temperatura</a></li>
+<li><a href="https://www.cnckitchen.com/blog/threaded-inserts-for-3d-prints-cheap-vs-expensive">CNC Kitchen: insertos roscados baratos contra caros, teste de arrancamento</a></li>
+<li><a href="https://www.cnckitchen.com/blog/helicoils-threaded-insets-and-embedded-nuts-in-3d-prints-strength-amp-strength-assessment">CNC Kitchen: helicoil, inserto e porca embutida comparados</a></li>
+</ul>
+<p class="kw">Palavras-chave: inserto, heat set, rosca, parafuso, m3, m4, m5, latão, porca embutida, montagem, caixa, tampa</p></article></div></main></div>
+<footer>3D Printing Club · Comunidade de impressão 3D do Dante Testa</footer></body></html>
